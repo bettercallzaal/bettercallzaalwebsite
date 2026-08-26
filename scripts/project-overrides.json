@@ -1,42 +1,124 @@
 {
-  "_comment": "Local curation layer for /projects, keyed by the upstream ZABAL Gamez project id (stable across renames). `stack` adds the tech chip upstream doesn't carry; `name` overrides the upstream display title when it's verbose. Unmapped ids fall back to the upstream name with no stack chip. Edit when new projects appear upstream.",
-  "01": { "stack": "Node.js · React · Farcaster" },
-  "02": { "stack": "Next.js · Vercel" },
-  "03": { "stack": "Next.js · Optimism · Airtable · Alchemy" },
-  "04": { "stack": "Claude API · Node.js" },
-  "05": { "name": "ZAOscribe", "stack": "Discord.js · Python" },
-  "06": { "stack": "React · Solana Web3.js" },
-  "07": { "stack": "Next.js · React" },
-  "08": { "stack": "Next.js · Base" },
-  "09": { "stack": "Next.js · Farcaster" },
-  "10": { "stack": "Next.js · React · Farcaster Snap SDK" },
-  "11": { "stack": "Next.js · Farcaster" },
-  "12": { "name": "nouns-snap", "stack": "React · Farcaster Snap SDK" },
-  "13": { "name": "duodo-snap", "stack": "React · Farcaster Snap SDK" },
-  "14": { "name": "zabalsnap1", "stack": "React · Farcaster Snap SDK" },
-  "15": { "name": "ltaesnap", "stack": "React · Farcaster Snap SDK" },
-  "16": { "stack": "Next.js · FFmpeg · OpenAI" },
-  "17": { "stack": "Discord.js · Lavalink" },
-  "18": { "stack": "Next.js · Supabase" },
-  "19": { "stack": "Astro · Optimism" },
-  "20": { "name": "fractalbot", "stack": "Node.js · Snapshot · Optimism" },
-  "21": { "name": "/zabal mini app", "stack": "Next.js · Farcaster" },
-  "22": { "stack": "Next.js · Farcaster" },
-  "23": { "stack": "Next.js · React" },
-  "24": { "stack": "Claude API · Discord.js · Node.js" },
-  "25": { "stack": "Next.js · Supabase · Telegram" },
-  "26": { "stack": "Node.js · Claude API" },
-  "27": { "stack": "ElizaOS · Solana Web3.js" },
-  "28": { "stack": "Web Audio API · React" },
-  "29": { "stack": "Next.js · Farcaster" },
-  "30": { "stack": "Next.js · React" },
-  "31": { "stack": "Astro / Next.js" },
-  "32": { "stack": "Next.js · Base · mint.club API" },
-  "33": { "stack": "Next.js · React" },
-  "34": { "stack": "Hono · Vercel · Farcaster Snap SDK" },
-  "36": { "name": "WaveWarZ-Base Finals settlement" },
-  "41": { "name": "zlank Empire daily-stats Snap" },
-  "42": { "name": "ZAO Snaps tab on zlank" },
-  "45": { "name": "ZABAL Gamez judging system" },
-  "46": { "name": "Knowledge-game report scorer" }
+  "_comment": "Local curation layer for /projects, keyed by the upstream repo path (owner/name) - stable across upstream renumbering. Concept entries with no repo are keyed 'name:<upstream name>'. Keys are matched case-insensitively. `stack` adds the tech chip upstream doesn't carry; `name` overrides a verbose upstream title. Unmatched projects fall back to the upstream name with no stack chip; unmatched KEYS are reported as orphans by sync-projects.js. Re-keyed from two-digit upstream ids on 2026-08-25 - those ids are maturity-ordered positions, not identities, so they renumber whenever a project changes maturity and silently mis-applied chips to the wrong project.",
+  "bettercallzaal/Aurdour": {
+    "stack": "Web Audio API · React"
+  },
+  "bettercallzaal/bcz-yapz": {
+    "stack": "Next.js · React"
+  },
+  "bettercallzaal/CoCConcertZ": {
+    "stack": "Next.js · Farcaster"
+  },
+  "bettercallzaal/duodo-snap": {
+    "name": "duodo-snap",
+    "stack": "React · Farcaster Snap SDK"
+  },
+  "bettercallzaal/farscout": {
+    "stack": "Claude API · Discord.js · Node.js"
+  },
+  "bettercallzaal/fishbowlz": {
+    "stack": "Next.js · Farcaster"
+  },
+  "bettercallzaal/fractalbotapril2026": {
+    "name": "fractalbot",
+    "stack": "Node.js · Snapshot · Optimism"
+  },
+  "bettercallzaal/hermes-orchestrator": {
+    "stack": "Node.js · Claude API"
+  },
+  "bettercallzaal/ltaesnap": {
+    "name": "ltaesnap",
+    "stack": "React · Farcaster Snap SDK"
+  },
+  "bettercallzaal/nouns-snap": {
+    "name": "nouns-snap",
+    "stack": "React · Farcaster Snap SDK"
+  },
+  "bettercallzaal/WARZAI": {
+    "stack": "ElizaOS · Solana Web3.js"
+  },
+  "bettercallzaal/wavewarzapp": {
+    "stack": "React · Solana Web3.js"
+  },
+  "bettercallzaal/zabalartsubmission": {
+    "stack": "Next.js · Farcaster"
+  },
+  "bettercallzaal/zabalsnap1": {
+    "name": "zabalsnap1",
+    "stack": "React · Farcaster Snap SDK"
+  },
+  "bettercallzaal/zao-101": {
+    "stack": "Astro / Next.js"
+  },
+  "bettercallzaal/zao-claude-skills": {
+    "stack": "Claude API · Node.js"
+  },
+  "bettercallzaal/ZAO-Leaderboard": {
+    "stack": "Next.js · Optimism · Airtable · Alchemy"
+  },
+  "bettercallzaal/ZAOFlights": {
+    "stack": "Next.js · React"
+  },
+  "bettercallzaal/zaomusicbot": {
+    "stack": "Discord.js · Lavalink"
+  },
+  "bettercallzaal/ZAONEXUS": {
+    "stack": "Next.js · Vercel"
+  },
+  "bettercallzaal/ZAOOS": {
+    "stack": "Node.js · React · Farcaster"
+  },
+  "bettercallzaal/zaoprojects": {
+    "stack": "Next.js · React"
+  },
+  "bettercallzaal/zaostock": {
+    "stack": "Next.js · Supabase"
+  },
+  "bettercallzaal/ZAOVideoEditor": {
+    "stack": "Next.js · FFmpeg · OpenAI"
+  },
+  "bettercallzaal/zlank": {
+    "stack": "Next.js · React · Farcaster Snap SDK"
+  },
+  "bettercallzaal/zlank-snap-template": {
+    "stack": "Hono · Vercel · Farcaster Snap SDK"
+  },
+  "bettercallzaal/ZOUNZ": {
+    "stack": "Next.js · Base · mint.club API"
+  },
+  "bettercallzaal/zpoidh": {
+    "stack": "Next.js · Base"
+  },
+  "name:July knowledge-game report scorer": {
+    "name": "Knowledge-game report scorer"
+  },
+  "name:WaveWarZ-Base Finals settlement surface": {
+    "name": "WaveWarZ-Base Finals settlement"
+  },
+  "name:ZABAL Gamez GitHub-auth judging system": {
+    "name": "ZABAL Gamez judging system"
+  },
+  "name:ZAO Snaps tab on zlank - 8 templates": {
+    "name": "ZAO Snaps tab on zlank"
+  },
+  "name:zlank Empire daily-stats Snap template": {
+    "name": "zlank Empire daily-stats Snap"
+  },
+  "ZAODEVZ/zabalgames": {
+    "name": "/zabal mini app",
+    "stack": "Next.js · Farcaster"
+  },
+  "ZAODEVZ/ZAOcowork": {
+    "stack": "Next.js · Supabase · Telegram"
+  },
+  "ZAODEVZ/ZAOfractal": {
+    "stack": "Astro · Optimism"
+  },
+  "ZAODEVZ/ZAOsribeBOT": {
+    "name": "ZAOscribe",
+    "stack": "Discord.js · Python"
+  },
+  "ZAODEVZ/Zuke": {
+    "stack": "Next.js · Farcaster"
+  }
 }
