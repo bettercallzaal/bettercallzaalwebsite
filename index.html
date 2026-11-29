@@ -1860,7 +1860,7 @@
           </div>
           <div class="story-chapter">
             <p class="ch-label">02 / The Bear-Market Builder</p>
-            <p>I came into web3 during the 2022 to 2023 bear market. The worst possible timing, which turned out to be the best: the people still building were serious, no tourists. I started ZTalent Agency, then pivoted it into The ZAO (ZTalent Artist Organization) in 2023 and turned toward creator infrastructure.</p>
+            <p>I came into web3 during the 2022 to 2023 bear market. The worst possible timing, which turned out to be the best: the people still building were serious, no tourists. I started ZTalent Agency, then pivoted it into The ZAO (ZTalent Artist Organization) in January 2024 and turned toward creator infrastructure.</p>
           </div>
           <div class="story-chapter">
             <p class="ch-label">03 / The Problem</p>
@@ -2069,22 +2069,22 @@
             <span class="portfolio-link">zaoos.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
           </a>
 
-          <a href="https://zabalgames.com" target="_blank" rel="noopener" class="portfolio-card">
+          <a href="https://zabalgamez.com" target="_blank" rel="noopener" class="portfolio-card">
             <div>
               <h3>ZABAL Gamez</h3>
               <p>Farcaster Vibe-Coding Challenge - Season 1. June prep / July ship / August finals. Open build-a-thon onboarding builders into ZAO.</p>
               <p id="zg-live-stats" style="margin-top: 0.4rem; font-size: 0.78rem; color: rgba(255,255,255,0.5); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.02em;">Loading live counts...</p>
             </div>
-            <span class="portfolio-link">zabalgames.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+            <span class="portfolio-link">zabalgamez.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
           </a>
           <script>
           (function() {
             var el = document.getElementById('zg-live-stats');
             if (!el) return;
             Promise.all([
-              fetch('https://zabalgames.com/data/workshop-leads.json', { cache: 'no-cache' }).then(function(r) { return r.json(); }).catch(function() { return { leads: [] }; }),
-              fetch('https://zabalgames.com/data/adoptable-projects.json', { cache: 'no-cache' }).then(function(r) { return r.json(); }).catch(function() { return { projects: [] }; }),
-              fetch('https://zabalgames.com/data/changelog.json', { cache: 'no-cache' }).then(function(r) { return r.json(); }).catch(function() { return { entries: [] }; })
+              fetch('https://zabalgamez.com/data/workshop-leads.json', { cache: 'no-cache' }).then(function(r) { return r.json(); }).catch(function() { return { leads: [] }; }),
+              fetch('https://zabalgamez.com/data/adoptable-projects.json', { cache: 'no-cache' }).then(function(r) { return r.json(); }).catch(function() { return { projects: [] }; }),
+              fetch('https://zabalgamez.com/data/changelog.json', { cache: 'no-cache' }).then(function(r) { return r.json(); }).catch(function() { return { entries: [] }; })
             ]).then(function(results) {
               var leads = (results[0].leads || []).length;
               var projects = (results[1].projects || []).length;
@@ -2450,6 +2450,7 @@
     <a href="mailto:zaalp99@gmail.com" class="footer-email">zaalp99@gmail.com</a>
     <div class="footer-legal">
       <a href="/projects/">Projects</a>
+      <a href="https://context.thezao.com" target="_blank" rel="noopener">Context boxes</a>
       <span>&middot;</span>
       <a href="https://nexus.thezao.com/">Nexus</a>
       <span>&middot;</span>
