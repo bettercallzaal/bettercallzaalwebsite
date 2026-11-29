@@ -2,11 +2,13 @@
 
 > Personal site of Zaal Panthaki (BetterCallZaal)  -  founder of The ZAO, co-founder of WaveWarZ. Open-source builder of AI-agent infrastructure and creator tools that return margin, data & IP to independent artists. 130+ public repos, built in public from Maine, USA.
 
-The brand constellation: BetterCallZaal (personal brand + consulting) -> The ZAO (parent artist organization, 250+ artists and creators, weekly fractal governance since Aug 2024) -> ZABAL (product layer: games, AI agents, $ZABAL token on Base).
+The brand constellation: BetterCallZaal (personal brand + consulting) -> The ZAO (parent artist organization, about 190 members, 120+ weekly sessions since 2024) -> ZABAL (product layer: games, AI agents, $ZABAL token on Base).
 
 The mission: streaming pays artists ~$0.003 per play and labels keep 80-85% of revenue. The ZAO ecosystem builds open-source (MIT) infrastructure so independent artists own their margin, data, and IP.
 
 ## Main pages
+
+- [Context boxes](https://context.thezao.com/): AI-readable ZAO context; source is the zao-icm repo, boxes/
 
 - [Home](https://bettercallzaal.com/): who Zaal is, portfolio, testimonials, contact
 - [Resume](https://bettercallzaal.com/resume/): full CV  -  BS EE (RIT 2022), $1.5M robotics at PCC Structurals, building automation work, founder history

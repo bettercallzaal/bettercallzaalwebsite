@@ -9,13 +9,13 @@
     "note": "USD approximation dropped per Zaal ruling 2026-09-28 (grill-2026-09-28-vault-morning.md item 2) to stop the page showing SOL and USD figures that drift against each other. Testimonial quotes ($60k+) are the speaker's words and are not edited."
   },
   "zao": {
-    "community_core": "250+ gated core artists + creators",
-    "community_reached": "1,000+ reached (open Farcaster + Discord)",
-    "community_display_rule": "Always show the split: gated core vs total reached. Never collapse to one ambiguous number.",
+    "community_core": "about 190 members",
+    "community_reached": "not counted separately",
+    "community_display_rule": "Show one figure: about 190 members.",
     "community_source": "https://www.thezao.com/",
-    "members_public_phrasing": "100+ gated members",
+    "members_public_phrasing": "about 190 members",
     "members_rule": "phrases.md bans citing specific holder counts in public copy",
-    "governance": "100+ weekly fractal meetings (week 100 hit May 2026)",
+    "governance": "120+ weekly sessions since 2024",
     "newsletter": "380+ daily editions",
     "newsletter_source": "https://paragraph.com/@thezao"
   },
