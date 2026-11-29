@@ -76,9 +76,9 @@
       "tagColor": "orange",
       "status": "active",
       "category": "core",
-      "blurb": "The umbrella DAO and impact network. Music + web3 community with 250+ artists + creators governing, collaborating, and shipping together. Everything else orbits this.",
+      "blurb": "The umbrella DAO and impact network. Music + web3 community with about 190 members governing, collaborating, and shipping together. Everything else orbits this.",
       "founded": "2024",
-      "audience": "100+ gated members on Base + open Farcaster + Discord",
+      "audience": "about 190 members on Base + open Farcaster + Discord",
       "monetization": "Sponsorships, festival revenue, $ZABAL token economy, Pro Tickets",
       "links": [
         {
@@ -139,7 +139,7 @@
       "category": "core",
       "blurb": "The gated Farcaster client where ZAO members govern, post, listen, and trade. Also the lab where new ecosystem things get prototyped before they graduate to their own home.",
       "founded": "2024",
-      "audience": "100+ gated members + dev contributors",
+      "audience": "about 190 members + dev contributors",
       "monetization": "OSS, no direct revenue; graduates billed to BCZ Strategies",
       "links": [
         {
