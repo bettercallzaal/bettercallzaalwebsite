@@ -86,6 +86,7 @@
       <div class="cta-row">
         <a class="cta" href="https://www.wavewarz.com/" target="_blank" rel="noopener">Visit wavewarz.com</a>
         <a class="cta cta-secondary" href="https://wavewarz-intelligence.vercel.app/" target="_blank" rel="noopener">Live stats</a>
+        <a class="cta cta-secondary" href="https://farcaster.xyz/wavewarz" target="_blank" rel="noopener">Farcaster @wavewarz</a>
       </div>
     </div>
   </header>
@@ -102,22 +103,22 @@
   <section>
     <div class="container">
       <h2>Live receipts <span class="accent">(verifiable)</span></h2>
-      <p style="font-size: 0.9rem;">Pulled from <a style="color: var(--accent);" href="https://wavewarz-intelligence.vercel.app/" target="_blank" rel="noopener">wavewarz-intelligence.vercel.app</a> - all numbers reconciled against on-chain settlement on Solana.</p>
+      <p style="font-size: 0.9rem;">Pulled live from <a style="color: var(--accent);" href="https://wavewarz.info/api/public/stats" target="_blank" rel="noopener">wavewarz.info/api/public/stats</a> - all numbers reconciled against on-chain settlement on Solana.</p>
       <div class="stat-grid">
         <div class="stat-tile">
-          <div class="stat-num">959.08 SOL</div>
+          <div class="stat-num" id="stat-volume">959.08 SOL</div>
           <div class="stat-desc">total volume settled across battles</div>
-          <div class="stat-src">1,585 battles, test battles excluded</div>
+          <div class="stat-src" id="stat-volume-src">1,585 battles, test battles excluded</div>
         </div>
         <div class="stat-tile">
-          <div class="stat-num">15.03 SOL</div>
+          <div class="stat-num" id="stat-payouts">15.03 SOL</div>
           <div class="stat-desc">paid out to artists - instant + automatic</div>
           <div class="stat-src">no royalty waitlist, no claim window</div>
         </div>
         <div class="stat-tile">
-          <div class="stat-num">43</div>
+          <div class="stat-num" id="stat-main">43</div>
           <div class="stat-desc">main battles (events) settled</div>
-          <div class="stat-src">+ 776 quick battles community-run</div>
+          <div class="stat-src" id="stat-main-src">+ 776 quick battles community-run</div>
         </div>
         <div class="stat-tile">
           <div class="stat-num">3.67 SOL</div>
@@ -125,6 +126,7 @@
           <div class="stat-src">lowest gatekeeper take in music</div>
         </div>
       </div>
+      <p id="stats-asof" style="font-size: 0.85rem; color: var(--text-dim); margin-top: 0.75rem;">Showing figures from the last manual update. Live feed loading...</p>
     </div>
   </section>
 
@@ -151,7 +153,40 @@
       <a href="https://wavewarz-intelligence.vercel.app/" target="_blank" rel="noopener">intelligence dashboard</a>
       &middot;
       <a href="https://x.com/hurric4n3ike" target="_blank" rel="noopener">@hurric4n3ike</a>
+      &middot;
+      <a href="https://farcaster.xyz/wavewarz" target="_blank" rel="noopener">Farcaster @wavewarz</a>
     </div>
   </footer>
+  <script>
+  (function () {
+    // Live stats from wavewarz.info. On any failure the hardcoded figures above stay in place.
+    var fallback = document.getElementById('stats-asof');
+    function fmt(n, digits) {
+      return Number(n).toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+    }
+    try {
+      fetch('https://wavewarz.info/api/public/stats', { headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .then(function (d) {
+          var when = new Date(d.updatedAt);
+          if (isNaN(when.getTime()) || !d.volume || !d.artistPayouts || !d.battles) throw new Error('unexpected shape');
+          document.getElementById('stat-volume').textContent = fmt(d.volume.totalSol, 2) + ' SOL';
+          document.getElementById('stat-volume-src').textContent = fmt(d.battles.total, 0) + ' battles listed, test battles excluded';
+          document.getElementById('stat-payouts').textContent = fmt(d.artistPayouts.totalSol, 2) + ' SOL';
+          document.getElementById('stat-main').textContent = fmt(d.battles.mainEvents, 0);
+          document.getElementById('stat-main-src').textContent = '+ ' + fmt(d.battles.quickBattles, 0) + ' quick battles community-run';
+          fallback.textContent = 'Live from wavewarz.info, as of ' + when.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) + '. Platform revenue tile is not in the live feed and stays at its last manual figure.';
+        })
+        .catch(function () {
+          fallback.textContent = 'Live feed unavailable. Showing figures from the last manual update.';
+        });
+    } catch (e) {
+      fallback.textContent = 'Live feed unavailable. Showing figures from the last manual update.';
+    }
+  })();
+  </script>
 </body>
 </html>
