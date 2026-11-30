@@ -7,7 +7,7 @@ follow-up PR wires the choice. Prepared 2026-08-20 for cowork card 34cbc6f1.
 
 The site just gained a revenue front door (Build Session offer, PR #37). Leads
 currently arrive one way: the Formspree contact form (`mjgajyqe`) emails
-zaalp99@gmail.com and dies there - no capture list, no follow-up sequence, no
+info@thezao.com and dies there - no capture list, no follow-up sequence, no
 record in the cowork CRM. "Cold email flow" here means two distinct needs:
 
 1. INBOUND lead capture + follow-up: someone hits the site, raises a hand,

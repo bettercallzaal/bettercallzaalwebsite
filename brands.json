@@ -113,7 +113,7 @@
       "plugIn": {
         "sponsor": {
           "label": "Sponsor a festival or program",
-          "url": "mailto:zaal@thezao.com?subject=ZAO sponsorship"
+          "url": "mailto:info@thezao.com?subject=ZAO sponsorship"
         },
         "collab": {
           "label": "Co-build a feature or chapter",
@@ -127,7 +127,7 @@
           "label": "Submit to a fractal session",
           "url": "https://farcaster.xyz/~/channel/zao"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -164,7 +164,7 @@
           "label": "Get gated access",
           "url": "https://thezao.com/community"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -197,7 +197,7 @@
           "label": "Hold + vote in haatz",
           "url": "https://thezao.com/zabal"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -220,13 +220,13 @@
       "plugIn": {
         "sponsor": {
           "label": "Sponsor a chapter",
-          "url": "mailto:zaal@thezao.com?subject=ZAO Festivals sponsorship"
+          "url": "mailto:info@thezao.com?subject=ZAO Festivals sponsorship"
         },
         "collab": {
           "label": "Co-host a chapter in your city",
-          "url": "mailto:zaal@thezao.com?subject=Co-host ZAO Festival"
+          "url": "mailto:info@thezao.com?subject=Co-host ZAO Festival"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -255,13 +255,13 @@
         },
         {
           "label": "Sponsor deck",
-          "url": "mailto:zaal@thezao.com?subject=ZAOstock sponsor deck"
+          "url": "mailto:info@thezao.com?subject=ZAOstock sponsor deck"
         }
       ],
       "plugIn": {
         "sponsor": {
           "label": "Sponsor a track ($1-25K)",
-          "url": "mailto:zaal@thezao.com?subject=ZAOstock sponsorship"
+          "url": "mailto:info@thezao.com?subject=ZAOstock sponsorship"
         },
         "customer": {
           "label": "Get a $50 Pro Ticket",
@@ -298,9 +298,9 @@
       "plugIn": {
         "collab": {
           "label": "Co-host (DMV music orgs)",
-          "url": "mailto:zaal@thezao.com?subject=NextZAOville"
+          "url": "mailto:info@thezao.com?subject=NextZAOville"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -327,9 +327,9 @@
         },
         "collab": {
           "label": "Promoter inquiries",
-          "url": "mailto:zaal@thezao.com?subject=COC Concertz"
+          "url": "mailto:info@thezao.com?subject=COC Concertz"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -368,7 +368,7 @@
       "plugIn": {
         "sponsor": {
           "label": "Sponsor a battle / season",
-          "url": "mailto:zaal@thezao.com?subject=WaveWarZ sponsorship"
+          "url": "mailto:info@thezao.com?subject=WaveWarZ sponsorship"
         },
         "customer": {
           "label": "Enter a battle",
@@ -378,7 +378,7 @@
           "label": "Technical co-founder applications (Base)",
           "url": "https://github.com/bettercallzaal/wwbase"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -415,7 +415,7 @@
           "label": "PR the standalone repo",
           "url": "https://github.com/bettercallzaal/fishbowlz"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -440,7 +440,7 @@
           "label": "PR the OSS DJ tool",
           "url": "https://github.com/bettercallzaal/Aurdour/pulls"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -580,7 +580,7 @@
           "label": "Subscribe",
           "url": "https://paragraph.com/@thezao"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -605,7 +605,7 @@
           "label": "PR an episode",
           "url": "https://github.com/bettercallzaal/zao-doots/pulls"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -634,7 +634,7 @@
           "label": "PR the bot",
           "url": "https://github.com/bettercallzaal/ZAOOS"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -663,7 +663,7 @@
           "label": "PR the pipeline",
           "url": "https://github.com/bettercallzaal/ZAOOS"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -692,7 +692,7 @@
           "label": "PR the bot",
           "url": "https://github.com/bettercallzaal/ZAOOS"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -721,7 +721,7 @@
           "label": "Onboard via /whoami DM",
           "url": "https://t.me/ZAOcoworkingBot"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -754,7 +754,7 @@
           "label": "Mint a bonfire",
           "url": "https://mint.bonfires.ai"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -785,9 +785,9 @@
         },
         "sponsor": {
           "label": "Fund a new bounty",
-          "url": "mailto:zaal@thezao.com?subject=Sponsor POIDH bounty"
+          "url": "mailto:info@thezao.com?subject=Sponsor POIDH bounty"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -822,9 +822,9 @@
       "plugIn": {
         "collab": {
           "label": "Co-design a game",
-          "url": "mailto:zaal@thezao.com?subject=ZABAL Gamez"
+          "url": "mailto:info@thezao.com?subject=ZABAL Gamez"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -861,7 +861,7 @@
           "label": "Fork the template",
           "url": "https://github.com/bettercallzaal/zlank-snap-template"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -890,7 +890,7 @@
           "label": "PR improvements",
           "url": "https://github.com/ZAODEVZ/ZAO101/pulls"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -915,7 +915,7 @@
           "label": "PR the OSS tool",
           "url": "https://github.com/bettercallzaal/ZAOVideoEditor/pulls"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -956,7 +956,7 @@
           "label": "Co-host a fractal community",
           "url": "https://optimystics.io/tools"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -979,13 +979,13 @@
       "plugIn": {
         "collab": {
           "label": "Artist signing inquiries",
-          "url": "mailto:zaal@thezao.com?subject=ZAO Music"
+          "url": "mailto:info@thezao.com?subject=ZAO Music"
         },
         "contributor": {
           "label": "Submit a song",
-          "url": "mailto:zaal@thezao.com?subject=ZAO Music submission"
+          "url": "mailto:info@thezao.com?subject=ZAO Music submission"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -1010,7 +1010,7 @@
           "label": "PR the bot",
           "url": "https://github.com/bettercallzaal/zaomusicbot/pulls"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -1043,7 +1043,7 @@
           "label": "PR the mini app",
           "url": "https://github.com/bettercallzaal/ZOUNZ/pulls"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     },
     {
@@ -1101,7 +1101,7 @@
           "label": "PR the utility",
           "url": "https://github.com/bettercallzaal/textsplitter/pulls"
         },
-        "contact": "zaal@thezao.com"
+        "contact": "info@thezao.com"
       }
     }
   ]
