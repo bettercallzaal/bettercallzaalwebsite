@@ -52,7 +52,6 @@ The personal site and brand hub for Zaal (FID: 19640) — a FOSS (free & open so
 - LinkedIn: linkedin.com/in/zaalp/
 - GitHub: github.com/bettercallzaal
 - Email: info@thezao.com
-- Email: info@thezao.com
 
 ## Goals for the Site
 
