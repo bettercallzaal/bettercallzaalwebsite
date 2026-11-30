@@ -84,7 +84,7 @@ Replace the entire `index.html`. Set up:
 - [ ] **Step 6: Build the Contact Form section**
 
 - Section heading: "Let's build something."
-- Subtext with mailto link to zaalp99@gmail.com
+- Subtext with mailto link to info@thezao.com
 - Fields: Your name (text), What do you want to build? (textarea), Best way to reach you (text)
 - Submit button
 - Placeholder "Book a call" link (href="#" with text indicating coming soon)
@@ -95,7 +95,7 @@ Replace the entire `index.html`. Set up:
 
 - "BetterCallZaal" brand text with gradient
 - Social icon row (same as hero): X, Instagram, LinkedIn, GitHub
-- Email: zaalp99@gmail.com as mailto link
+- Email: info@thezao.com as mailto link
 - Top border separator
 - Compact padding
 

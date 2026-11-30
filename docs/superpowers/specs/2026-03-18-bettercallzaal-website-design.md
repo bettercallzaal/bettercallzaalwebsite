@@ -69,7 +69,7 @@ Two parts:
 **Submission form:** "Worked with Zaal? Leave a testimonial."
 - Fields: Your name, your profile link (X/LinkedIn/website), your testimonial
 - Submissions email Zaal for approval before going live
-- Email sent to zaalp99@gmail.com
+- Email sent to info@thezao.com
 
 ### 5. Contact Form
 
@@ -81,7 +81,7 @@ Two parts:
 
 - BetterCallZaal branding
 - Social icons: X, Instagram, LinkedIn, GitHub
-- Email: zaalp99@gmail.com
+- Email: info@thezao.com
 
 ## Social Links
 
@@ -91,7 +91,7 @@ Two parts:
 | Instagram | @bettercallzaal |
 | LinkedIn | https://www.linkedin.com/in/zaalp/ |
 | GitHub | https://github.com/bettercallzaal |
-| Email | zaalp99@gmail.com |
+| Email | info@thezao.com |
 
 ## Out of Scope
 

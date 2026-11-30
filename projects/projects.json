@@ -125,7 +125,7 @@
           "type": "extend",
           "desc": "The dashboard and public site for ZAOstock 2026, an artist-built festival in Ellsworth, Maine - team login, volunteer signup, working circles, and the day-of schedule.",
           "stack": "Next.js · Supabase",
-          "repo": "bettercallzaal/zaostock"
+          "repo": "ZAODEVZ/ZAOstock"
         },
         {
           "name": "ZAOfractal",
