@@ -224,7 +224,7 @@ On Zaal's primary laptop, key paths:
 
 ## Forms + integrations to know
 
-- **Contact form** — Formspree `mjgajyqe` (zaalp99@gmail.com personal + info@thezao.com ZAO)
+- **Contact form** -- Formspree `mjgajyqe` (info@thezao.com)
 - **Testimonial form** — Formspree `mqeywpvw`
 - **Mentor/speaker signup** (on /zabalgames.html) — Formspree `mjgajyqe` (same as contact, with hidden `form_source=zabal-games-mentor-signup` discriminator)
 - **ZABAL Gamez application form** — Supabase-backed (separate from Formspree), currently in placeholder state per script

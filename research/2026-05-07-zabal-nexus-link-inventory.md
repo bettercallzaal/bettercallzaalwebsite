@@ -134,8 +134,7 @@ Status: paused April 2026 for Juke partnership (per ZAO OS research doc 280).
 | Warpcast | https://warpcast.com/bettercallzaal |
 | Instagram | https://instagram.com/bettercallzaal |
 | LinkedIn | https://www.linkedin.com/in/zaalp/ |
-| Email | mailto:info@thezao.com |
-| Email | info@thezao.com / info@thezao.com |
+| Email | info@thezao.com |
 
 ## 10. BCZ YapZ (podcast)
 
