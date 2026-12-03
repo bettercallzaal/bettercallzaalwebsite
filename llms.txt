@@ -4,7 +4,7 @@
 
 The brand constellation: BetterCallZaal (personal brand + consulting) -> The ZAO (parent artist organization, about 190 members, 120+ weekly sessions since 2024) -> ZABAL (product layer: games, AI agents, $ZABAL token on Base).
 
-The mission: streaming pays artists ~$0.003 per play and labels keep 80-85% of revenue. The ZAO ecosystem builds open-source (MIT) infrastructure so independent artists own their margin, data, and IP.
+The mission: streaming pays artists less than a cent a play and labels take most of the revenue. The ZAO ecosystem builds open-source (MIT) infrastructure so independent artists own their margin, data, and IP.
 
 ## Main pages
 
