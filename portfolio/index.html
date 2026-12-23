@@ -115,6 +115,117 @@
     @media (max-width: 600px) { .container { padding: 0 1rem; } .case > summary { padding: 1rem 2.75rem 1rem 1rem; } .case .body { padding: 0 1rem 1rem; } }
     @media print { .case { border-color: #ccc; } .case .body { display: block; } }
   </style>
+  <style>
+    /* Material moved here from the front page (ORD-2538). */
+    .moved { --surface-raised: #19191f; --radius: 6px; --gradient-main: linear-gradient(135deg, #ff6b35, #ff3d6e, #00e5ff); }
+    .moved h2.section-title { margin-bottom: 1.25rem; }
+    .moved details > summary { cursor: pointer; }
+    .moved .section-label { margin-top: 2rem; }
+    .moved .field input, .moved .field textarea { border-color: #45434f; }
+    .moved .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    .moved .section-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--orange); margin-bottom: 1rem; }
+    .moved .section-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    .moved .about-text { font-size: clamp(1rem, 1.8vw, 1.2rem); color: var(--text-muted); max-width: 680px; line-height: 1.75; font-weight: 300; }
+    .moved .about-text strong { color: var(--text); font-weight: 500; }
+    .moved .about-header { display: flex; align-items: flex-start; gap: clamp(1.5rem, 4vw, 2.5rem); margin-bottom: 0.5rem; }
+    .moved .about-pfp { width: clamp(100px, 20vw, 160px); height: clamp(100px, 20vw, 160px); border-radius: var(--radius); object-fit: cover; border: 2px solid var(--border); flex-shrink: 0; }
+    .moved .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.5rem; margin-bottom: 2.5rem; }
+    .moved .stat-item { text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.25rem; transition: border-color 0.2s; }
+    .moved .stat-item:hover { border-color: var(--border-hover); }
+    .moved .stat-item a { text-decoration: none; color: inherit; display: block; }
+    .moved .stat-number { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(1.4rem, 3vw, 1.9rem); color: var(--cyan); line-height: 1.1; }
+    .moved .stat-label { font-size: clamp(0.7rem, 1.2vw, 0.78rem); color: var(--text); font-weight: 600; text-transform: none; letter-spacing: 0; margin-top: 0.35rem; margin-bottom: 0.3rem; }
+    .moved .stat-source { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: var(--text-dim); letter-spacing: 0.05em; line-height: 1.4; display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem; word-break: break-word; }
+    .moved .stat-source svg { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 2; opacity: 0.7; flex-shrink: 0; }
+    .moved .stat-old-label-hidden { font-size: clamp(0.65rem, 1.2vw, 0.75rem); color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-top: 0.25rem; font-weight: 400; }
+    .moved .problem-block { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--orange); border-radius: var(--radius); padding: 1.5rem 1.75rem; margin: 2.5rem 0; max-width: 680px; }
+    .moved .problem-lede { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--orange); margin-bottom: 0.6rem; }
+    .moved .problem-stat { color: var(--text); font-size: 1rem; margin-bottom: 0.6rem; }
+    .moved .problem-stat b { color: var(--gold); }
+    .moved .problem-kicker { color: var(--text-muted); font-size: 0.9rem; }
+    .moved .doors { padding: clamp(2.5rem, 6vh, 4rem) 0 0; }
+    .moved .doors-tagline { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(1rem, 2.5vw, 1.25rem); color: var(--text); margin-bottom: 1.25rem; }
+    .moved .doors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .moved .door { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.4rem; color: var(--text); text-decoration: none; transition: border-color 0.2s, transform 0.2s; }
+    .moved .door:hover { border-color: var(--border-hover); transform: translateY(-2px); }
+    .moved .door h3 { font-family: 'Syne', sans-serif; font-size: 1.05rem; margin-bottom: 0.35rem; }
+    .moved .door.door-artists h3 { color: var(--orange); }
+    .moved .door.door-builders h3 { color: var(--cyan); }
+    .moved .door.door-communities h3 { color: var(--gold); }
+    .moved .door p { color: var(--text-muted); font-size: 0.88rem; }
+    .moved .story { margin-top: 2.5rem; border-top: 1px solid var(--border); padding-top: 1.5rem; max-width: 680px; }
+    .moved .story > summary { cursor: pointer; list-style: none; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--cyan); display: flex; align-items: center; justify-content: space-between; }
+    .moved .story > summary::-webkit-details-marker { display: none; }
+    .moved .story > summary::after { content: '+'; font-family: 'JetBrains Mono', monospace; color: var(--text-muted); display: inline-block; transition: transform 0.2s; }
+    .moved .story[open] > summary::after { transform: rotate(45deg); }
+    .moved .story-body { margin-top: 1.5rem; display: grid; gap: 1.4rem; }
+    .moved .story-chapter .ch-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--orange); margin-bottom: 0.4rem; }
+    .moved .story-chapter p:last-child { color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; }
+    .moved .journey-timeline { position: relative; max-width: 680px; margin-top: 0.5rem; }
+    .moved .tl-item { display: grid; grid-template-columns: 70px 1fr; gap: 1.25rem; margin-bottom: 1.5rem; position: relative; padding-left: 1.25rem; border-left: 2px solid rgba(255, 107, 53, 0.25); }
+    .moved .tl-item:last-child { margin-bottom: 0; }
+    .moved .tl-year { font-family: 'Syne', sans-serif; font-weight: 700; color: var(--orange); font-size: clamp(0.9rem, 1.5vw, 1rem); padding-top: 0.1rem; }
+    .moved .tl-content h4 { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(0.9rem, 1.4vw, 1rem); color: var(--text); margin: 0 0 0.2rem; }
+    .moved .tl-content p { color: var(--text-muted); font-size: clamp(0.8rem, 1.3vw, 0.88rem); margin: 0; font-weight: 300; font-style: italic; }
+    .moved .about-paths { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; max-width: 680px; }
+    .moved .portfolio-hero { display: grid; grid-template-columns: auto 1fr; gap: clamp(1.5rem, 4vw, 2.5rem); align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.5rem, 3vw, 2.5rem); margin-top: 2.5rem; margin-bottom: 2rem; transition: border-color 0.3s ease; }
+    .moved .portfolio-hero-logo { width: clamp(80px, 15vw, 120px); height: clamp(80px, 15vw, 120px); border-radius: var(--radius); object-fit: contain; }
+    .moved .portfolio-hero h3 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(1.3rem, 3vw, 1.8rem); margin-bottom: 0.5rem; background: var(--gradient-main); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .moved .portfolio-hero p { font-size: clamp(0.88rem, 1.4vw, 0.95rem); color: var(--text-muted); font-weight: 300; line-height: 1.65; margin-bottom: 1rem; max-width: 520px; }
+    .moved .portfolio-hero-stats { display: flex; gap: clamp(1rem, 3vw, 2rem); margin-bottom: 1rem; }
+    .moved .portfolio-hero-stat { font-size: clamp(0.7rem, 1.2vw, 0.78rem); color: var(--text-muted); font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; }
+    .moved .portfolio-hero-stat strong { color: var(--cyan); font-weight: 700; }
+    .moved .portfolio-link { font-size: 0.8rem; font-weight: 500; color: var(--text-dim); display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 0; min-height: 44px; transition: color 0.3s ease; }
+    .moved .portfolio-link svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .moved .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .moved .portfolio-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.25rem, 2.5vw, 1.75rem) clamp(1rem, 2vw, 1.5rem); display: flex; flex-direction: column; justify-content: space-between; min-height: 160px; transition: border-color 0.3s ease, transform 0.2s ease; }
+    .moved .portfolio-card h3 { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(0.95rem, 1.5vw, 1.05rem); margin-bottom: 0.5rem; }
+    .moved .portfolio-card p { font-size: clamp(0.8rem, 1.3vw, 0.85rem); color: var(--text-muted); font-weight: 300; line-height: 1.5; flex-grow: 1; }
+    .moved .portfolio-card .stat-badge { display: inline-block; font-size: 0.7rem; font-weight: 600; color: var(--cyan); letter-spacing: 0.5px; margin-top: 0.5rem; }
+    .moved .testimonial-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
+    .moved .testimonial-carousel { position: relative; margin-top: 2.5rem; overflow: hidden; }
+    .moved .testimonial-track { display: flex; transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1); }
+    .moved .testimonial-slide { flex: 0 0 100%; padding: 0 0.5rem; box-sizing: border-box; }
+    .moved .testimonial-controls { display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; }
+    .moved .testimonial-arrows { display: flex; gap: 0.5rem; }
+    .moved .testimonial-arrow { width: 40px; height: 40px; border-radius: 50%; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: border-color 0.2s, color 0.2s, transform 0.15s; }
+    .moved .testimonial-arrow:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-1px); }
+    .moved .testimonial-arrow svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+    .moved .testimonial-dots { display: flex; gap: 0.4rem; }
+    .moved .testimonial-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border); border: none; cursor: pointer; transition: background 0.2s, transform 0.2s; padding: 0; }
+    .moved .testimonial-dot.active { background: var(--orange); transform: scale(1.3); }
+    .moved .testimonial-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.25rem, 3vw, 2rem); position: relative; }
+    .moved .testimonial-card::before { content: '\201C'; font-family: 'Syne', sans-serif; font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1; color: var(--text-dim); position: absolute; top: 0.75rem; left: clamp(0.75rem, 2vw, 1.25rem); }
+    .moved .testimonial-quote { font-size: clamp(0.88rem, 1.4vw, 0.95rem); color: var(--text-muted); font-weight: 300; line-height: 1.7; margin-bottom: 1.25rem; padding-top: 1.5rem; }
+    .moved .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+    .moved .testimonial-author-name { font-weight: 600; font-size: 0.9rem; }
+    .moved .testimonial-avatar { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.82rem; color: #0a0a1a; background: var(--gradient-main); }
+    .moved .testimonial-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .moved .testimonial-author-link { font-size: 0.75rem; color: var(--text-dim); transition: color 0.3s ease; padding: 0.25rem 0; }
+    .moved .testimonial-submit { margin-top: 4rem; max-width: 520px; }
+    .moved .testimonial-submit h3 { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.3rem; margin-bottom: 0.5rem; }
+    .moved .testimonial-submit > p { font-size: 0.9rem; color: var(--text-muted); font-weight: 300; margin-bottom: 1.75rem; }
+    .moved .field { margin-bottom: 1.25rem; }
+    .moved .field label { display: block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; }
+    .moved .field input, .moved .field textarea { width: 100%; background: var(--surface-raised); border: 1px solid var(--border); color: var(--text); font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 400; padding: 0.85rem 1rem; border-radius: var(--radius); outline: none; transition: border-color 0.3s ease, box-shadow 0.3s ease; }
+    .moved .field input::placeholder, .moved .field textarea::placeholder { color: var(--text-dim); }
+    .moved .field input:focus, .moved .field textarea:focus { border-color: var(--orange); box-shadow: 0 0 0 1px rgba(255, 107, 53, 0.3); }
+    .moved .field textarea { resize: vertical; min-height: 110px; }
+    .moved .btn-submit { background: transparent; border: 1.5px solid var(--orange); color: var(--orange); font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; padding: 1rem 2rem; min-height: 48px; cursor: pointer; border-radius: var(--radius); position: relative; overflow: hidden; transition: color 0.35s ease; margin-top: 0.5rem; }
+    .moved .channel-form .btn-submit { padding: 0.7rem 1.25rem; font-size: 0.72rem; margin-top: 0.25rem; }
+    .moved .btn-submit::before { content: ''; position: absolute; inset: 0; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform 0.35s ease; z-index: 0; }
+    .moved .btn-submit span { position: relative; z-index: 1; }
+    .moved .form-success { display: none; padding: 2rem 0; }
+    .moved .form-success.show { display: block; animation: fadeUp 0.5s ease forwards; }
+    .moved .form-success h4 { font-family: 'Syne', sans-serif; font-size: 1.4rem; margin-bottom: 0.5rem; color: var(--cyan); }
+    .moved .form-success p { color: var(--text-muted); font-weight: 300; }
+    .moved .section-divider { width: 1px; height: clamp(40px, 8vh, 80px); background: linear-gradient(to bottom, transparent, var(--border), transparent); margin: 0 auto; }
+    @media (hover: hover) and (pointer: fine) { .moved .portfolio-hero:hover { border-color: var(--border-hover); } .moved .portfolio-card:hover { border-color: var(--border-hover); transform: translateY(-2px); } .moved .portfolio-card:hover .portfolio-link { color: var(--cyan); } .moved .portfolio-hero:hover .portfolio-link { color: var(--cyan); } .moved .testimonial-author-link:hover { color: var(--cyan); } .moved .btn-submit:hover { color: var(--bg); } .moved .btn-submit:hover::before { transform: scaleX(1); } }
+    @media (hover: none) and (pointer: coarse) { .moved .portfolio-hero:active { border-color: var(--border-hover); } .moved .portfolio-card:active { border-color: var(--border-hover); } .moved .portfolio-card:active .portfolio-link { color: var(--cyan); } .moved .btn-submit:active { color: var(--bg); background: var(--orange); } }
+    .moved .portfolio-hero:focus-visible, .moved .portfolio-card:focus-visible, .moved .btn-submit:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+    @media (max-width: 768px) { .moved .about-paths { grid-template-columns: 1fr; } .moved .portfolio-hero { grid-template-columns: 1fr; text-align: center; } .moved .portfolio-hero-logo { margin: 0 auto; } .moved .portfolio-hero-stats { justify-content: center; flex-wrap: wrap; } .moved .portfolio-grid { grid-template-columns: 1fr; } .moved .portfolio-card { min-height: auto; } .moved .testimonial-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 480px) { .moved .field { margin-bottom: 1.5rem; } .moved .field label { font-size: 0.8rem; } .moved .btn-submit { width: 100%; } .moved .tl-item { grid-template-columns: 60px 1fr; gap: 1rem; } .moved .stats-row { grid-template-columns: 1fr; gap: 0.75rem; } .moved .about-header { flex-direction: column; align-items: flex-start; } .moved .testimonial-controls { gap: 0.75rem; flex-wrap: wrap; } }
+  </style>
 </head>
 <body>
   <nav>
@@ -179,7 +290,7 @@
           <h4>Problem</h4>
           <p>Independent artists mostly compete for exposure and get nothing if they lose, and streaming pays fractions of a cent per play. WaveWarZ is built around a different structure: every battle pays both artists, and listeners who read the music well can earn from it. A platform that handles money has to be explainable. Press, grant reviewers and artists outside crypto need a plain account of where each unit of SOL goes, and that account has to match the chain. The platform also needed an audience and a supply of artists, and I had a community to offer both.</p>
           <h4>My role</h4>
-          <ul><li>Co-founder of WaveWarZ on the ZAO side, alongside the platform developer and the design and marketing lead.</li><li>Owner of wwtracker, the public analytics repo that reads the program and treasury on Solana mainnet and decodes it instruction by instruction.</li><li>Owner of the ZAO-side connection: ZAO members and events feed the platform, and the platform's battles feed ZAO programs.</li><li>I directed agent lanes to do much of the repository work, under a rule that held: pull requests only, and I merge.</li></ul>
+          <ul><li>Co-founder of WaveWarZ on the ZAO side, alongside the platform developer and the design and marketing lead.</li><li>Owner of wwtracker, the analytics repo that reads the program and treasury on Solana mainnet and decodes it instruction by instruction.</li><li>Owner of the ZAO-side connection: ZAO members and events feed the platform, and the platform's battles feed ZAO programs.</li><li>I directed agent lanes to do much of the repository work, under a rule that held: pull requests only, and I merge.</li></ul>
           <h4>What I built and ran</h4>
           <ul><li>wwtracker, a Next.js dashboard showing the treasury, the fee model, a business ledger and the decoded program.</li><li>A check of the whitepaper's fee claim against onchain instruction data from Dune, written up in plain words with what it covers and what it does not.</li><li>A published finding that platform revenue ran higher than artist payouts, and that the gap came from battle-launch fees rather than trading fees. I put that tension on the page instead of hiding it.</li><li>A stats API contract so partner sites can embed platform data.</li><li>A staleness gate that warns and then fails when data gets old, and a rule for corrections: a retired figure goes into a superseded-figures test so a fix cannot reach one page and miss another.</li><li>Weekly battle programming, an artist onboarding guide, a clippers guide, a press kit, and a platform explainer written as the link to send to press and grant reviewers.</li><li>WaveWarZ as the settlement venue for the ZABAL Gamez finals.</li></ul>
           <h4>Outcome</h4>
@@ -187,7 +298,7 @@
           <h4>Skills shown</h4>
           <div class="chips"><span class="chip">Onchain coordination</span><span class="chip">Creator economy</span><span class="chip">Community</span><span class="chip">DevRel</span><span class="chip">Data quality</span><span class="chip">AI-agent ops</span></div>
           <h4>Links</h4>
-          <ul><li><a href="https://wavewarz.info" target="_blank" rel="noopener">wavewarz.info</a></li><li><a href="https://wwtracker.vercel.app" target="_blank" rel="noopener">Live analytics</a></li><li><a href="https://github.com/bettercallzaal/wwtracker" target="_blank" rel="noopener">wwtracker (public repo)</a></li><li><a href="/wavewarz/" target="_blank" rel="noopener">WaveWarZ on this site</a></li><li><a href="https://zabalgamez.com/results" target="_blank" rel="noopener">ZABAL Gamez finals record</a></li></ul>
+          <ul><li><a href="https://wavewarz.info" target="_blank" rel="noopener">wavewarz.info</a></li><li><a href="https://wwtracker.vercel.app" target="_blank" rel="noopener">Live analytics</a></li><li><a href="/wavewarz/" target="_blank" rel="noopener">WaveWarZ on this site</a></li><li><a href="https://zabalgamez.com/results" target="_blank" rel="noopener">ZABAL Gamez finals record</a></li></ul>
         </div>
       </details>
       
@@ -238,6 +349,354 @@
     </div>
   </section>
 
+  <section class="moved">
+    <div class="container">
+      <h2>More work</h2>
+      <div class="doors">
+    <div>
+      <h2 class="doors-tagline">Three doors. All real. Pick yours.</h2>
+      <div class="doors-grid">
+        <a class="door door-communities" href="/#contact">
+          <h3>Sponsors &amp; Partners</h3>
+          <p>Reach creators across The ZAO. Sponsor a festival or program, co-build, or get the right introduction. 2 festivals produced, ZAOstock Oct 2026.</p>
+        </a>
+        <a class="door door-artists" href="https://thezao.com/community" target="_blank" rel="noopener">
+          <h3>Artists</h3>
+          <p>Join The ZAO. Own your margin, data and IP: battle on WaveWarZ, play festivals, keep what you earn.</p>
+        </a>
+        <a class="door door-builders" href="/projects/">
+          <h3>Builders</h3>
+          <p>120+ repos, MIT and forkable wherever they are mine. Adopt a project, join ZABAL Gamez, or build on the agent stack.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="portfolio-grid" style="margin-bottom: 2rem;">
+        <a href="/dev-hub" class="portfolio-card">
+          <div>
+            <h3>ZAO Dev Hub</h3>
+            <p>Client work, community projects and local tools in one directory, with search, categories and a shareable link for each project.</p>
+          </div>
+          <span class="portfolio-link">Browse the project directory &rarr;</span>
+        </a>
+        <a href="https://bettercallzaal.github.io/zao-repos/" target="_blank" rel="noopener" class="portfolio-card">
+          <div>
+            <h3>Repository Dashboard</h3>
+            <p>Explore public repositories by activity, product line and deployment status. See when the data was last refreshed.</p>
+          </div>
+          <span class="portfolio-link">Browse the dashboard &rarr;</span>
+        </a>
+      </div>
+
+      <p class="section-sub" style="color: var(--text-muted); font-size: 1rem; max-width: 720px; margin-bottom: 2rem;">Curated current work up top. Full project list (everything I am running, advising, or have shipped) lives in the dropdown below - or browse the full open-source catalog at <a href="/projects/" style="color: var(--orange);">/projects</a>. It's all FOSS - MIT and forkable wherever the code is mine.</p>
+
+      <p class="section-label" style="margin-top: 0.5rem; color: var(--orange);">Tier 1 - Front Line</p>
+      <div class="portfolio-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+        <a href="/zao/" class="portfolio-card">
+          <div>
+            <h3>The ZAO</h3>
+            <p>The umbrella org I founded. Impact community bringing ownership back to independent artists. 120+ weekly sessions since 2024, MIT licensed.</p>
+            <span class="stat-badge">Founder</span>
+          </div>
+          <span class="portfolio-link">My pitch &rarr; thezao.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="/wavewarz/" class="portfolio-card">
+          <div>
+            <h3>WaveWarZ</h3>
+            <p>Co-founder. Onchain artist prediction markets on Solana. Instant and automatic settlement to artists. Artists battle, fans trade.</p>
+          </div>
+          <span class="portfolio-link">My pitch &rarr; wavewarz.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="/bczyapz/" class="portfolio-card">
+          <div>
+            <h3>BCZ YapZ</h3>
+            <p>Long-form interviews with builders, artists, and operators across the ZAO + Farcaster ecosystem. Episodes, transcripts, RSS.</p>
+          </div>
+          <span class="portfolio-link">My pitch &rarr; bczyapz.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="/zaostock/" class="portfolio-card">
+          <div>
+            <h3>ZAOstock</h3>
+            <p>Year 1 is done: seven independent acts on one stage, all day, free to attend, livestreamed on Twitch. Part of the 9th Annual Art of Ellsworth.</p>
+            <span class="stat-badge">Held Oct 3, 2026 &middot; Ellsworth, Maine</span>
+          </div>
+          <span class="portfolio-link">More <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="https://zaomixz.vercel.app/" target="_blank" rel="noopener" class="portfolio-card">
+          <div>
+            <h3>ZAO MixZ</h3>
+            <p>A two-deck DJ app in the browser. DJ MixZ, the bot DJ, mixes a set on its own and hands over when a human takes the decks. The ZAO crate pulls every artist on SongChainn, and a whole stream runs from a phone.</p>
+            <span class="stat-badge">Built with IMan</span>
+          </div>
+          <span class="portfolio-link">zaomixz.vercel.app <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+      </div>
+
+      <p class="section-label" style="margin: 2.5rem 0 1rem; color: var(--gold);">AI Agent Infrastructure</p>
+      <div class="portfolio-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+        <a href="https://github.com/bettercallzaal/hermes-orchestrator" target="_blank" rel="noopener" class="portfolio-card">
+          <div>
+            <h3>Hermes Orchestrator</h3>
+            <p>Supervisor framework for AI agents - classify, spawn, watch, intervene, learn. The pattern behind agents that build agents.</p>
+            <span class="stat-badge">MIT</span>
+          </div>
+          <span class="portfolio-link">GitHub <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="https://github.com/bettercallzaal/zlank" target="_blank" rel="noopener" class="portfolio-card">
+          <div>
+            <h3>Zlank</h3>
+            <p>No-code Farcaster Snap builder. Stack blocks, hit deploy, share to feed. FarHack 2026 Snap category winner ($1,000 prize). Built on @farcaster/snap + Next.js 16.</p>
+            <span class="stat-badge">FarHack winner</span>
+          </div>
+          <span class="portfolio-link">GitHub <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="https://github.com/bettercallzaal/farscout" target="_blank" rel="noopener" class="portfolio-card">
+          <div>
+            <h3>Farscout</h3>
+            <p>Free autonomous Farcaster research scout for the ZAO ecosystem - surfaces signal from the feed, unattended.</p>
+          </div>
+          <span class="portfolio-link">GitHub <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="https://github.com/bettercallzaal/zao-claude-skills" target="_blank" rel="noopener" class="portfolio-card">
+          <div>
+            <h3>ZAO Claude Skills</h3>
+            <p>Hand-written Claude Code skills powering the ZAO bot fleet - meeting capture, research, distribution.</p>
+          </div>
+          <span class="portfolio-link">GitHub <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+      </div>
+
+      <p class="section-label" style="margin: 2.5rem 0 1rem; color: var(--cyan);">Tier 2 - Also Building</p>
+      <div class="portfolio-grid">
+        <a href="/streaming/" class="portfolio-card">
+          <div>
+            <h3>Streaming + Twitch</h3>
+            <p>Daily Twitch streaming with a co-host - crypto education for an audience already comfortable with internet money. Interviews + onboarding.</p>
+            <span class="stat-badge">In flight</span>
+          </div>
+          <span class="portfolio-link">More <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="/maine/" class="portfolio-card">
+          <div>
+            <h3>Maine Work</h3>
+            <p>Local project management + builds for Maine clients. Construction project management and hospitality websites.</p>
+            <span class="stat-badge">Client work</span>
+          </div>
+          <span class="portfolio-link">More <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+        <a href="/engineering-past/" class="portfolio-card">
+          <div>
+            <h3>Engineering Past</h3>
+            <p>BS Electrical Engineering (RIT 2022). Led a $1.5M robotics project at PCC Structurals. Automation tech at a lab.</p>
+          </div>
+          <span class="portfolio-link">More <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+
+      </div>
+
+      <details style="margin-top: 2.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.25rem;">
+        <summary style="cursor: pointer; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1rem; color: var(--text); letter-spacing: 0.02em;">More work + ecosystem hubs</summary>
+        <div class="portfolio-grid" style="margin-top: 1rem;">
+          <a href="https://www.thezao.com/" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>The ZAO</h3>
+              <p>The umbrella org. Impact community bringing ownership back to independent artists. 120+ weekly sessions since 2024, MIT licensed.</p>
+            </div>
+            <span class="portfolio-link">thezao.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="https://zaoos.com" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>ZAO OS</h3>
+              <p>Farcaster social client for music communities. Encrypted messaging, 9-platform music player, governance tools.</p>
+            </div>
+            <span class="portfolio-link">zaoos.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="https://zabalgamez.com" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>ZABAL Gamez</h3>
+              <p>Farcaster Vibe-Coding Challenge - Season 1. June prep / July ship / August finals. Open build-a-thon onboarding builders into ZAO.</p>
+            </div>
+            <span class="portfolio-link">zabalgamez.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="https://zaofestivals.com/" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>ZAO Festivals</h3>
+              <p>IRL events at crypto conferences. ZAO-Palooza (NYC), ZAO-Chella (Miami). 2 festivals.</p>
+            </div>
+            <span class="portfolio-link">zaofestivals.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="https://open.spotify.com/show/1Bk6bsMYciOMyJohMVZUgt" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>Let's Talk About Ethereum</h3>
+              <p>Weekly podcast on the Ethereum ecosystem. Three seasons as Let's Talk About Web3 first.</p>
+            </div>
+            <span class="portfolio-link">Spotify <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="https://paragraph.com/@thezao" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>Daily Newsletter</h3>
+              <p>400+ editions of build-in-public documentation across the ZAO ecosystem.</p>
+            </div>
+            <span class="portfolio-link">paragraph.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="/kit.html" class="portfolio-card">
+            <div>
+              <h3>ZABAL Brand Kit</h3>
+              <p>Every brand in the ZABAL umbrella - what it is, status, audience, monetization, and exactly how to sponsor, collab, customer, or contribute. 31 brands, 9 categories, machine-readable JSON.</p>
+            </div>
+            <span class="portfolio-link">bettercallzaal.com/kit <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="https://nexus.thezao.com/" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>ZABAL Nexus</h3>
+              <p>Every brand, site, social, repo, and contract across the ZAO ecosystem in one place.</p>
+            </div>
+            <span class="portfolio-link">bettercallzaal.com/nexus <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+
+          <a href="/outdoors/" class="portfolio-card">
+            <div>
+              <h3>Outdoors</h3>
+              <p>Eagle Scout (2016). National Ski Patroller (2014-present): Blue Hills MA, Mt Hood OR, Hermon Mountain ME.</p>
+            </div>
+            <span class="portfolio-link">More <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="https://github.com/bettercallzaal/ZOUNZ" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>ZOUNZ</h3>
+              <p>Farcaster music mini app. AI music generation, Audius discovery, Zora NFT minting on Base, attention markets on Solana.</p>
+            </div>
+            <span class="portfolio-link">github.com/bettercallzaal/ZOUNZ <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+
+          <a href="https://cocconcertz.com/" target="_blank" rel="noopener" class="portfolio-card">
+            <div>
+              <h3>COC Concertz</h3>
+              <p>Concert promotion + virtual venue community in the ZAO ecosystem.</p>
+            </div>
+            <span class="portfolio-link">cocconcertz.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="moved">
+    <div class="container">
+      <div id="appearances">
+    <div class="moved-inner">
+      <p class="section-label">Media</p>
+      <h2 class="section-title">Shows &amp; streams</h2>
+      <p class="section-sub" style="color: var(--text-muted); font-size: 1rem; max-width: 720px; margin-bottom: 2rem;">Where I show up regularly - hosting, co-hosting, and building in public across the Farcaster + web3-music world.</p>
+      <div class="portfolio-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+        <a href="https://open.spotify.com/show/1Bk6bsMYciOMyJohMVZUgt" target="_blank" rel="noopener" class="portfolio-card">
+          <div>
+            <h3>Let's Talk About Ethereum</h3>
+            <p>Weekly co-hosted live show on the Ethereum ecosystem (three prior seasons as Let's Talk About Web3). Live build-with-Claude segments + ecosystem deep dives.</p>
+          </div>
+          <span class="portfolio-link">Spotify &rarr; <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+        <a href="/bczyapz/" class="portfolio-card">
+          <div>
+            <h3>BCZ YapZ</h3>
+            <p>My long-form interview show with builders, artists, and operators across the ZAO + Farcaster ecosystem. Searchable episodes, transcripts, YouTube chapters.</p>
+          </div>
+          <span class="portfolio-link">Watch &amp; read &rarr; <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+        <a href="https://twitch.tv/bettercallzaal" target="_blank" rel="noopener" class="portfolio-card">
+          <div>
+            <h3>Twitch + streaming</h3>
+            <p>Daily Twitch streaming with a co-host - crypto education for an audience already comfortable with internet money. Interviews + onboarding to Farcaster.</p>
+          </div>
+          <span class="portfolio-link">twitch.tv/bettercallzaal &rarr; <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+        </a>
+        <div class="portfolio-card">
+          <div>
+            <h3>People in Crypto</h3>
+            <p>Featured in "People in Crypto" (pages 102-103, powered by FUSDCrypto.com): "Zaal Panthaki (BetterCallZaal) - Rebuilding Ownership for Independent Artists".</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="testimonials">
+    <div class="moved-inner">
+      <p class="section-label">Testimonials</p>
+      <h2 class="section-title">What people are saying</h2>
+
+      <details style="margin-top: 2rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.25rem;">
+        <summary style="cursor: pointer; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1rem; color: var(--text); letter-spacing: 0.02em;">Read what people say (2)</summary>
+        <div style="display: grid; gap: 1rem; margin-top: 1.25rem;">
+          <div class="testimonial-card">
+            <p class="testimonial-quote">Zaal helped build and scale WaveWarZ ... with a completely new music model, ... and organized and hosted our first in real life WaveWarZ battle. Without Zaal WaveWarZ would not be dominating Web 3 Music the way it is now. This is your GUY.</p>
+            <div class="testimonial-author">
+              <span class="testimonial-avatar" aria-hidden="true">HU</span>
+              <span class="testimonial-author-name">Hurric4n3Ike</span>
+              <a class="testimonial-author-link" href="https://x.com/hurric4n3ike" target="_blank" rel="noopener">@hurric4n3ike</a>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-quote">I have been connecting with Zaal since 2022 and he has been creating spaces for communications where to coordinate which has helped me to share my journey at the same time I learn from others, which has created positive weekly bridges where to align and give and receive information and opportunities.</p>
+            <div class="testimonial-author">
+              <span class="testimonial-avatar" aria-hidden="true">JC</span>
+              <span class="testimonial-author-name">Jose Cabrera</span>
+              <a class="testimonial-author-link" href="https://x.com/joseacabrerav" target="_blank" rel="noopener">@joseacabrerav</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Testimonial submission -->
+      <div class="testimonial-submit">
+        <h3>Worked with Zaal?</h3>
+        <p>Leave a testimonial. Submissions are reviewed before going live.</p>
+        <form id="testimonialForm" action="https://formspree.io/f/mqeywpvw" method="POST">
+          <div class="field">
+            <label for="t-name">Your Name</label>
+            <input type="text" id="t-name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="t-link">Your Profile Link</label>
+            <input type="url" id="t-link" name="link" placeholder="https://x.com/yourhandle">
+          </div>
+          <div class="field">
+            <label for="t-text">Your Testimonial</label>
+            <textarea id="t-text" name="testimonial" placeholder="What was your experience working with Zaal?" required></textarea>
+          </div>
+          <button type="submit" class="btn-submit"><span>Submit Testimonial</span></button>
+        </form>
+        <div class="form-success" id="testimonialSuccess">
+          <h4>Thanks!</h4>
+          <p>Your testimonial has been submitted for review.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+    </div>
+  </section>
+
   <section>
     <div class="container">
       <h2>Contact</h2>
@@ -260,6 +719,25 @@
       }
       window.addEventListener('hashchange', openHash);
       openHash();
+    })();
+  </script>
+  <script>
+    (function () {
+      var form = document.getElementById('testimonialForm');
+      var button = form.querySelector('button');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (button.disabled) return;
+        button.disabled = true;
+        fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+          .then(function (res) {
+            if (!res.ok) throw new Error(res.status);
+            form.style.display = 'none';
+            document.getElementById('testimonialSuccess').classList.add('show');
+          })
+          .catch(function () { alert('Something went wrong. Try emailing info@thezao.com directly.'); })
+          .then(function () { button.disabled = false; });
+      });
     })();
   </script>
 </body>

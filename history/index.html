@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Story &amp; Timeline - BetterCallZaal</title>
-  <meta name="description" content="The full arc of Zaal Panthaki (BetterCallZaal): from electrical engineer leading a $1.5M robotics project to founder of The ZAO, creator of WaveWarZ and COC Concertz, and an open-source builder with 130+ public repos. The whole story, dated, in one place.">
+  <meta name="description" content="The full arc of Zaal Panthaki (BetterCallZaal): from electrical engineer leading a $1.5M robotics project to founder of The ZAO, creator of WaveWarZ and COC Concertz, and an open-source builder with 120+ public repos. The whole story, dated, in one place.">
   <link rel="canonical" href="https://bettercallzaal.com/history/">
   <meta name="robots" content="index, follow, max-image-preview:large">
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Story &amp; Timeline - BetterCallZaal">
-  <meta property="og:description" content="From a $1.5M robotics project to founding The ZAO and building 130+ open-source projects in public. The full BetterCallZaal timeline.">
+  <meta property="og:description" content="From a $1.5M robotics project to founding The ZAO and building 120+ open-source projects in public. The full BetterCallZaal timeline.">
   <meta property="og:url" content="https://bettercallzaal.com/history/">
   <meta property="og:image" content="https://bettercallzaal.com/assets/icon.png">
   <meta name="twitter:card" content="summary">
@@ -41,13 +41,13 @@
     "@type": "FAQPage",
     "mainEntity": [
       { "@type": "Question", "name": "Who is BetterCallZaal?",
-        "acceptedAnswer": { "@type": "Answer", "text": "BetterCallZaal is Zaal Panthaki, an electrical engineer and open-source builder based in Maine. He is the founder of The ZAO, a decentralized creator ecosystem, and the co-founder of WaveWarZ. He builds AI-agent infrastructure and creator tools in public with 130+ open-source repositories." } },
+        "acceptedAnswer": { "@type": "Answer", "text": "BetterCallZaal is Zaal Panthaki, an electrical engineer and open-source builder based in Maine. He is the founder of The ZAO, a decentralized creator ecosystem, and the co-founder of WaveWarZ. He builds AI-agent infrastructure and creator tools in public with 120+ open-source repositories." } },
       { "@type": "Question", "name": "What is The ZAO?",
         "acceptedAnswer": { "@type": "Answer", "text": "The ZAO is a decentralized impact community for independent music artists, founded by Zaal Panthaki. It returns profit margin, data, and IP ownership to creators, running on Farcaster and Base with weekly peer-validated Fractal governance." } },
       { "@type": "Question", "name": "What does Zaal Panthaki build?",
         "acceptedAnswer": { "@type": "Answer", "text": "Zaal builds creator infrastructure in the open: WaveWarZ (on-chain music prediction markets on Solana), COC Concertz (metaverse concerts), ZABAL (an ecosystem token and builder program), Sparkz, zaalcaster, and BCZ Strategies, an open-source consulting practice." } },
       { "@type": "Question", "name": "What is Zaal Panthaki's background?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Zaal is an electrical engineer (B.S., Rochester Institute of Technology, 2022). He led a $1.5M robotics project at PCC Structurals and works in building automation at a biomedical research institution in Maine, before and while building The ZAO ecosystem." } }
+        "acceptedAnswer": { "@type": "Answer", "text": "Zaal is an electrical engineer (B.S., Rochester Institute of Technology, 2022). He led a $1.5M robotics project at PCC Structurals and works as an automation tech at a lab, before and while building The ZAO ecosystem." } }
     ]
   }
   </script>
@@ -132,6 +132,118 @@
       .fade-in { opacity: 1; transform: none; transition: none; }
     }
   </style>
+  <style>
+    /* Material moved here from the front page (ORD-2538). */
+    .moved { --surface-raised: #19191f; --radius: 6px; --gradient-main: linear-gradient(135deg, #ff6b35, #ff3d6e, #00e5ff); }
+    .moved h2.section-title { margin-bottom: 1.25rem; }
+    .moved details > summary { cursor: pointer; }
+    .moved .section-label { margin-top: 2rem; }
+    .moved .field input, .moved .field textarea { border-color: #45434f; }
+    .moved .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    .moved .section-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--orange); margin-bottom: 1rem; }
+    .moved .section-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(1.8rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    .moved .about-text { font-size: clamp(1rem, 1.8vw, 1.2rem); color: var(--text-muted); max-width: 680px; line-height: 1.75; font-weight: 300; }
+    .moved .about-text strong { color: var(--text); font-weight: 500; }
+    .moved .about-header { display: flex; align-items: flex-start; gap: clamp(1.5rem, 4vw, 2.5rem); margin-bottom: 0.5rem; }
+    .moved .about-pfp { width: clamp(100px, 20vw, 160px); height: clamp(100px, 20vw, 160px); border-radius: var(--radius); object-fit: cover; border: 2px solid var(--border); flex-shrink: 0; }
+    .moved .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.5rem; margin-bottom: 2.5rem; }
+    .moved .stat-item { text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.25rem; transition: border-color 0.2s; }
+    .moved .stat-item:hover { border-color: var(--border-hover); }
+    .moved a.stat-item { display: block; text-decoration: none; color: inherit; }
+    .moved .stat-item a { text-decoration: none; color: inherit; display: block; }
+    .moved .stat-number { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(1.4rem, 3vw, 1.9rem); color: var(--cyan); line-height: 1.1; }
+    .moved .stat-label { font-size: clamp(0.7rem, 1.2vw, 0.78rem); color: var(--text); font-weight: 600; text-transform: none; letter-spacing: 0; margin-top: 0.35rem; margin-bottom: 0.3rem; }
+    .moved .stat-source { font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; color: var(--text-dim); letter-spacing: 0.05em; line-height: 1.4; display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem; word-break: break-word; }
+    .moved .stat-source svg { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 2; opacity: 0.7; flex-shrink: 0; }
+    .moved .stat-old-label-hidden { font-size: clamp(0.65rem, 1.2vw, 0.75rem); color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-top: 0.25rem; font-weight: 400; }
+    .moved .problem-block { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--orange); border-radius: var(--radius); padding: 1.5rem 1.75rem; margin: 2.5rem 0; max-width: 680px; }
+    .moved .problem-lede { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--orange); margin-bottom: 0.6rem; }
+    .moved .problem-stat { color: var(--text); font-size: 1rem; margin-bottom: 0.6rem; }
+    .moved .problem-stat b { color: var(--gold); }
+    .moved .problem-kicker { color: var(--text-muted); font-size: 0.9rem; }
+    .moved .doors { padding: clamp(2.5rem, 6vh, 4rem) 0 0; }
+    .moved .doors-tagline { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(1rem, 2.5vw, 1.25rem); color: var(--text); margin-bottom: 1.25rem; }
+    .moved .doors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .moved .door { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.4rem; color: var(--text); text-decoration: none; transition: border-color 0.2s, transform 0.2s; }
+    .moved .door:hover { border-color: var(--border-hover); transform: translateY(-2px); }
+    .moved .door h3 { font-family: 'Syne', sans-serif; font-size: 1.05rem; margin-bottom: 0.35rem; }
+    .moved .door.door-artists h3 { color: var(--orange); }
+    .moved .door.door-builders h3 { color: var(--cyan); }
+    .moved .door.door-communities h3 { color: var(--gold); }
+    .moved .door p { color: var(--text-muted); font-size: 0.88rem; }
+    .moved .story { margin-top: 2.5rem; border-top: 1px solid var(--border); padding-top: 1.5rem; max-width: 680px; }
+    .moved .story > summary { cursor: pointer; list-style: none; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--cyan); display: flex; align-items: center; justify-content: space-between; }
+    .moved .story > summary::-webkit-details-marker { display: none; }
+    .moved .story > summary::after { content: '+'; font-family: 'JetBrains Mono', monospace; color: var(--text-muted); display: inline-block; transition: transform 0.2s; }
+    .moved .story[open] > summary::after { transform: rotate(45deg); }
+    .moved .story-body { margin-top: 1.5rem; display: grid; gap: 1.4rem; }
+    .moved .story-chapter .ch-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--orange); margin-bottom: 0.4rem; }
+    .moved .story-chapter p:last-child { color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; }
+    .moved .journey-timeline { position: relative; max-width: 680px; margin-top: 0.5rem; }
+    .moved .tl-item { display: grid; grid-template-columns: 70px 1fr; gap: 1.25rem; margin-bottom: 1.5rem; position: relative; padding-left: 1.25rem; border-left: 2px solid rgba(255, 107, 53, 0.25); }
+    .moved .tl-item:last-child { margin-bottom: 0; }
+    .moved .tl-year { font-family: 'Syne', sans-serif; font-weight: 700; color: var(--orange); font-size: clamp(0.9rem, 1.5vw, 1rem); padding-top: 0.1rem; }
+    .moved .tl-content h4 { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(0.9rem, 1.4vw, 1rem); color: var(--text); margin: 0 0 0.2rem; }
+    .moved .tl-content p { color: var(--text-muted); font-size: clamp(0.8rem, 1.3vw, 0.88rem); margin: 0; font-weight: 300; font-style: italic; }
+    .moved .about-paths { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; max-width: 680px; }
+    .moved .portfolio-hero { display: grid; grid-template-columns: auto 1fr; gap: clamp(1.5rem, 4vw, 2.5rem); align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.5rem, 3vw, 2.5rem); margin-top: 2.5rem; margin-bottom: 2rem; transition: border-color 0.3s ease; }
+    .moved .portfolio-hero-logo { width: clamp(80px, 15vw, 120px); height: clamp(80px, 15vw, 120px); border-radius: var(--radius); object-fit: contain; }
+    .moved .portfolio-hero h3 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(1.3rem, 3vw, 1.8rem); margin-bottom: 0.5rem; background: var(--gradient-main); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .moved .portfolio-hero p { font-size: clamp(0.88rem, 1.4vw, 0.95rem); color: var(--text-muted); font-weight: 300; line-height: 1.65; margin-bottom: 1rem; max-width: 520px; }
+    .moved .portfolio-hero-stats { display: flex; gap: clamp(1rem, 3vw, 2rem); margin-bottom: 1rem; }
+    .moved .portfolio-hero-stat { font-size: clamp(0.7rem, 1.2vw, 0.78rem); color: var(--text-muted); font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; }
+    .moved .portfolio-hero-stat strong { color: var(--cyan); font-weight: 700; }
+    .moved .portfolio-link { font-size: 0.8rem; font-weight: 500; color: var(--text-dim); display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 0; min-height: 44px; transition: color 0.3s ease; }
+    .moved .portfolio-link svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .moved .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .moved .portfolio-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.25rem, 2.5vw, 1.75rem) clamp(1rem, 2vw, 1.5rem); display: flex; flex-direction: column; justify-content: space-between; min-height: 160px; transition: border-color 0.3s ease, transform 0.2s ease; }
+    .moved .portfolio-card h3 { font-family: 'Syne', sans-serif; font-weight: 700; font-size: clamp(0.95rem, 1.5vw, 1.05rem); margin-bottom: 0.5rem; }
+    .moved .portfolio-card p { font-size: clamp(0.8rem, 1.3vw, 0.85rem); color: var(--text-muted); font-weight: 300; line-height: 1.5; flex-grow: 1; }
+    .moved .portfolio-card .stat-badge { display: inline-block; font-size: 0.7rem; font-weight: 600; color: var(--cyan); letter-spacing: 0.5px; margin-top: 0.5rem; }
+    .moved .testimonial-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
+    .moved .testimonial-carousel { position: relative; margin-top: 2.5rem; overflow: hidden; }
+    .moved .testimonial-track { display: flex; transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1); }
+    .moved .testimonial-slide { flex: 0 0 100%; padding: 0 0.5rem; box-sizing: border-box; }
+    .moved .testimonial-controls { display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; }
+    .moved .testimonial-arrows { display: flex; gap: 0.5rem; }
+    .moved .testimonial-arrow { width: 40px; height: 40px; border-radius: 50%; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: border-color 0.2s, color 0.2s, transform 0.15s; }
+    .moved .testimonial-arrow:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-1px); }
+    .moved .testimonial-arrow svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+    .moved .testimonial-dots { display: flex; gap: 0.4rem; }
+    .moved .testimonial-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border); border: none; cursor: pointer; transition: background 0.2s, transform 0.2s; padding: 0; }
+    .moved .testimonial-dot.active { background: var(--orange); transform: scale(1.3); }
+    .moved .testimonial-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.25rem, 3vw, 2rem); position: relative; }
+    .moved .testimonial-card::before { content: '\201C'; font-family: 'Syne', sans-serif; font-size: clamp(2.5rem, 8vw, 4rem); line-height: 1; color: var(--text-dim); position: absolute; top: 0.75rem; left: clamp(0.75rem, 2vw, 1.25rem); }
+    .moved .testimonial-quote { font-size: clamp(0.88rem, 1.4vw, 0.95rem); color: var(--text-muted); font-weight: 300; line-height: 1.7; margin-bottom: 1.25rem; padding-top: 1.5rem; }
+    .moved .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+    .moved .testimonial-author-name { font-weight: 600; font-size: 0.9rem; }
+    .moved .testimonial-avatar { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; font-family: 'Syne', sans-serif; font-weight: 700; font-size: 0.82rem; color: #0a0a1a; background: var(--gradient-main); }
+    .moved .testimonial-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .moved .testimonial-author-link { font-size: 0.75rem; color: var(--text-dim); transition: color 0.3s ease; padding: 0.25rem 0; }
+    .moved .testimonial-submit { margin-top: 4rem; max-width: 520px; }
+    .moved .testimonial-submit h3 { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.3rem; margin-bottom: 0.5rem; }
+    .moved .testimonial-submit > p { font-size: 0.9rem; color: var(--text-muted); font-weight: 300; margin-bottom: 1.75rem; }
+    .moved .field { margin-bottom: 1.25rem; }
+    .moved .field label { display: block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; }
+    .moved .field input, .moved .field textarea { width: 100%; background: var(--surface-raised); border: 1px solid var(--border); color: var(--text); font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 400; padding: 0.85rem 1rem; border-radius: var(--radius); outline: none; transition: border-color 0.3s ease, box-shadow 0.3s ease; }
+    .moved .field input::placeholder, .moved .field textarea::placeholder { color: var(--text-dim); }
+    .moved .field input:focus, .moved .field textarea:focus { border-color: var(--orange); box-shadow: 0 0 0 1px rgba(255, 107, 53, 0.3); }
+    .moved .field textarea { resize: vertical; min-height: 110px; }
+    .moved .btn-submit { background: transparent; border: 1.5px solid var(--orange); color: var(--orange); font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; padding: 1rem 2rem; min-height: 48px; cursor: pointer; border-radius: var(--radius); position: relative; overflow: hidden; transition: color 0.35s ease; margin-top: 0.5rem; }
+    .moved .channel-form .btn-submit { padding: 0.7rem 1.25rem; font-size: 0.72rem; margin-top: 0.25rem; }
+    .moved .btn-submit::before { content: ''; position: absolute; inset: 0; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform 0.35s ease; z-index: 0; }
+    .moved .btn-submit span { position: relative; z-index: 1; }
+    .moved .form-success { display: none; padding: 2rem 0; }
+    .moved .form-success.show { display: block; animation: fadeUp 0.5s ease forwards; }
+    .moved .form-success h4 { font-family: 'Syne', sans-serif; font-size: 1.4rem; margin-bottom: 0.5rem; color: var(--cyan); }
+    .moved .form-success p { color: var(--text-muted); font-weight: 300; }
+    .moved .section-divider { width: 1px; height: clamp(40px, 8vh, 80px); background: linear-gradient(to bottom, transparent, var(--border), transparent); margin: 0 auto; }
+    @media (hover: hover) and (pointer: fine) { .moved .portfolio-hero:hover { border-color: var(--border-hover); } .moved .portfolio-card:hover { border-color: var(--border-hover); transform: translateY(-2px); } .moved .portfolio-card:hover .portfolio-link { color: var(--cyan); } .moved .portfolio-hero:hover .portfolio-link { color: var(--cyan); } .moved .testimonial-author-link:hover { color: var(--cyan); } .moved .btn-submit:hover { color: var(--bg); } .moved .btn-submit:hover::before { transform: scaleX(1); } }
+    @media (hover: none) and (pointer: coarse) { .moved .portfolio-hero:active { border-color: var(--border-hover); } .moved .portfolio-card:active { border-color: var(--border-hover); } .moved .portfolio-card:active .portfolio-link { color: var(--cyan); } .moved .btn-submit:active { color: var(--bg); background: var(--orange); } }
+    .moved .portfolio-hero:focus-visible, .moved .portfolio-card:focus-visible, .moved .btn-submit:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+    @media (max-width: 768px) { .moved .about-paths { grid-template-columns: 1fr; } .moved .portfolio-hero { grid-template-columns: 1fr; text-align: center; } .moved .portfolio-hero-logo { margin: 0 auto; } .moved .portfolio-hero-stats { justify-content: center; flex-wrap: wrap; } .moved .portfolio-grid { grid-template-columns: 1fr; } .moved .portfolio-card { min-height: auto; } .moved .testimonial-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 480px) { .moved .field { margin-bottom: 1.5rem; } .moved .field label { font-size: 0.8rem; } .moved .btn-submit { width: 100%; } .moved .tl-item { grid-template-columns: 60px 1fr; gap: 1rem; } .moved .stats-row { grid-template-columns: 1fr; gap: 0.75rem; } .moved .about-header { flex-direction: column; align-items: flex-start; } .moved .testimonial-controls { gap: 0.75rem; flex-wrap: wrap; } }
+  </style>
 </head>
 <body>
   <nav>
@@ -145,10 +257,10 @@
     <div class="container">
       <div class="eyebrow">The story - beginning to now</div>
       <h1>From robotics to <span class="accent">building in the open</span>.</h1>
-      <p class="hero-sub"><strong>Zaal Panthaki</strong> - electrical engineer turned open-source builder. He led a <strong>$1.5M robotics project</strong>, then pointed that systems instinct at creator infrastructure: founding <strong>The ZAO</strong>, co-founding <strong>WaveWarZ</strong>, and shipping 130+ projects in public. Here's the whole arc.</p>
+      <p class="hero-sub"><strong>Zaal Panthaki</strong> - electrical engineer turned open-source builder. He led a <strong>$1.5M robotics project</strong>, then pointed that systems instinct at creator infrastructure: founding <strong>The ZAO</strong>, co-founding <strong>WaveWarZ</strong>, and shipping 120+ projects in public. Here's the whole arc.</p>
       <div class="facts">
         <div class="fact"><div class="n">2024</div><div class="l">Founded The ZAO</div></div>
-        <div class="fact"><div class="n">130+</div><div class="l">Open-source repos</div></div>
+        <div class="fact"><div class="n">120+</div><div class="l">Open-source repos</div></div>
         <div class="fact"><div class="n">7</div><div class="l">COC Concertz shows</div></div>
         <div class="fact"><div class="n">400+</div><div class="l">Newsletter editions</div></div>
       </div>
@@ -159,7 +271,7 @@
     <div class="container">
       <h2>The <span class="accent">through-line</span></h2>
       <p>Every venture points the same way: give creators the ownership, upside, and infrastructure that extractive platforms take - and build it all in public.</p>
-      <p>Zaal trained as an electrical engineer at RIT and spent his early career in automation, leading a $1.5M robotics project before moving to building automation at a biomedical research institution in Maine. That systems discipline is the foundation: real, running systems, not slideware. In January 2024 he started The ZAO to flip the math for independent artists - and it grew into governance, on-chain markets, metaverse concerts, festivals, and an open-source fleet.</p>
+      <p>Zaal trained as an electrical engineer at RIT and spent his early career in automation, leading a $1.5M robotics project before moving to work as an automation tech at a lab. That systems discipline is the foundation: real, running systems, not slideware. In January 2024 he started The ZAO to flip the math for independent artists - and it grew into governance, on-chain markets, metaverse concerts, festivals, and an open-source fleet.</p>
     </div>
   </section>
 
@@ -173,13 +285,13 @@
         <div class="item"><div class="date">2022 - 2024</div><h3>Automation Engineer, PCC Structurals</h3><p>Leads a $1.5M robotics project (structured-light scanning); roughly 7x throughput.</p></div>
         <div class="item"><div class="date">2022</div><h3>ZTalent Agency</h3><p>First attempt to support independent artists - the seed that becomes The ZAO.</p></div>
         <div class="item big"><div class="date">2024</div><h3>Founds The ZAO</h3><p>Pivots ZTalent into a decentralized creator ecosystem on Farcaster + Base.</p></div>
-        <div class="item"><div class="date">2024</div><h3>ZAO-Palooza + ZAO-Chella</h3><p>Flagship live events at NFT NYC and Art Basel Miami. Begins building automation work at a biomedical research institution in Maine.</p></div>
+        <div class="item"><div class="date">2024</div><h3>ZAO-Palooza + ZAO-Chella</h3><p>Flagship live events at NFT NYC and Art Basel Miami. Begins work as an automation tech at a lab.</p></div>
         <div class="item big"><div class="date">2025</div><h3>The build-in-public era</h3><p>First wave of public GitHub repos - the open-source fleet starts shipping fast.</p></div>
         <div class="item"><div class="date">Mar 2025</div><h3>COC Concertz #1</h3><p>The metaverse concert series launches. Seven shows produced through 2026.</p></div>
         <div class="item big"><div class="date">Aug 2025</div><h3>WaveWarZ goes on-chain</h3><p>Live-traded music prediction markets on Solana, with automated artist payouts.</p></div>
         <div class="item"><div class="date">Jan 2026</div><h3>$ZABAL launches on Base</h3><p>The ecosystem token, wrapped as an Empire with leaderboards and boosters.</p></div>
         <div class="item"><div class="date">May 2026</div><h3>ZABAL Gamez Season 1</h3><p>A builder tournament and workshop program across artist, builder, and creator tracks.</p></div>
-        <div class="item big"><div class="date">2026</div><h3>Sparkz, zaalcaster, BCZ Strategies</h3><p>130+ open-source repos. Open-source consulting with live Maine clients.</p></div>
+        <div class="item big"><div class="date">2026</div><h3>Sparkz, zaalcaster, BCZ Strategies</h3><p>120+ open-source repos. Open-source consulting with live Maine clients.</p></div>
         <div class="item"><div class="date">Oct 2026</div><h3>ZAOstock festival</h3><p>A flagship festival in Ellsworth, Maine - bridging rural Maine to web3. Held Saturday 3 October 2026, Franklin Street Parklet, Ellsworth, Maine. Free entry, no ticket, no gate. 7 acts played.</p></div>
       </div>
     </div>
@@ -194,9 +306,174 @@
         <a class="v" href="/wavewarz/" style="text-decoration:none;"><div class="tag">2025 &middot; Solana</div><h3>WaveWarZ</h3><p>On-chain music prediction markets with automated artist payouts.</p></a>
         <a class="v" href="/zao/" style="text-decoration:none;"><div class="tag">2025 &middot; Metaverse</div><h3>COC Concertz</h3><p>A recurring metaverse concert series - seven shows and counting.</p></a>
         <a class="v" href="/zabalgames.html" style="text-decoration:none;"><div class="tag">2026 &middot; Base</div><h3>ZABAL</h3><p>Ecosystem token plus a builder tournament. Back the work, not the coin.</p></a>
-        <a class="v" href="/projects/" style="text-decoration:none;"><div class="tag">Ongoing &middot; Tools</div><h3>The open-source fleet</h3><p>130+ public repos - AI agents, Farcaster clients, creator tools.</p></a>
+        <a class="v" href="/projects/" style="text-decoration:none;"><div class="tag">Ongoing &middot; Tools</div><h3>The open-source fleet</h3><p>120+ public repos - AI agents, Farcaster clients, creator tools.</p></a>
         <a class="v" href="/resume/" style="text-decoration:none;"><div class="tag">Consulting</div><h3>BCZ Strategies</h3><p>Open-source consulting - build in the open, and it funds The ZAO.</p></a>
       </div>
+    </div>
+  </section>
+
+  <section class="moved">
+    <div class="container">
+      <h2>Why I build in the open</h2>
+      <div class="about-header">
+        <img src="/assets/pfp.jpeg" alt="Zaal Panthaki" class="about-pfp" width="160" height="160" loading="lazy">
+        <div>
+          <p class="about-text">For too long, middlemen have extracted from artists - their revenue, their data, their audiences. I build the infrastructure that gives it back.</p>
+          <p class="about-text" style="margin-top: 1rem;">I'm Zaal - a free &amp; open source software (FOSS) builder based in Maine. Electrical engineer by training (BS EE, RIT 2022) - I led a $1.5M robotics project at PCC Structurals before turning that automation instinct toward shipping open-source software in public, lately AI-agent systems that run an entire creator ecosystem. Automation tech at a lab. <strong>Founder of The ZAO</strong>, <strong>co-founder of WaveWarZ</strong>. I build in public - 120+ open-source repos on <a href="https://github.com/bettercallzaal" target="_blank" rel="noopener" style="color: var(--cyan);">GitHub</a> (<a href="/resume/" style="color: var(--cyan);">full resume</a>).</p>
+          <p class="about-text" style="margin-top: 1rem;">I also connect builders, artists, and communities with the right people to make things happen. Whether you need infrastructure built or the right introduction made - that's what I do.</p>
+          <p class="about-text" style="margin-top: 1rem;"><a href="/history/" style="color: var(--orange); font-weight: 500;">See the full story &amp; timeline &rarr;</a> - from robotics to founding The ZAO, dated start to now.</p>
+        </div>
+      </div>
+
+      <p class="section-sub" style="color: var(--text-muted); font-size: 0.95rem; max-width: 680px; margin-top: 1.5rem;">Receipts, not vanity. Every number below ties to a public source you can verify.</p>
+      <div class="stats-row">
+        <a class="stat-item" href="https://wavewarz-intelligence.vercel.app/" target="_blank" rel="noopener">
+          <div class="stat-number">959 SOL</div>
+          <div class="stat-label">fan-trading volume on WaveWarZ &middot; artists paid direct, instant &amp; automatic onchain</div>
+          <span class="stat-source"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>wavewarz-intelligence.vercel.app &middot; 1,585 battles &middot; settled straight to artists, no middleman - snapshot: September 28, 2026</span>
+        </a>
+        <a class="stat-item" href="https://www.thezao.com/" target="_blank" rel="noopener">
+          <div class="stat-number">Open</div>
+          <div class="stat-label">community</div>
+          <span class="stat-source"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>thezao.com &middot; gated roster + open Farcaster/Discord</span>
+        </a>
+        <a class="stat-item" href="https://github.com/bettercallzaal" target="_blank" rel="noopener">
+          <div class="stat-number">120+</div>
+          <div class="stat-label">open-source repos shipped</div>
+          <span class="stat-source"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>github.com/bettercallzaal &middot; 124 public repos on 23 December 2026</span>
+        </a>
+        <a class="stat-item" href="https://www.thezao.com/" target="_blank" rel="noopener">
+          <div class="stat-number">120+</div>
+          <div class="stat-label">weekly sessions since 2024</div>
+          <span class="stat-source"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>ZAO Fractal, since 2024</span>
+        </a>
+        <a class="stat-item" href="https://paragraph.com/@thezao" target="_blank" rel="noopener">
+          <div class="stat-number">400+</div>
+          <div class="stat-label">newsletter editions published</div>
+          <span class="stat-source"><svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>paragraph.com/@thezao &middot; 428 published posts on 23 December 2026</span>
+        </a>
+      </div>
+
+      <div class="problem-block">
+        <p class="problem-lede">The problem I keep pointing everything at</p>
+        <p class="problem-stat">Streaming pays artists less than a cent a play. Labels take most of the revenue. Platforms own the audience, the data, and the algorithm - when one shuts down, artists lose everything.</p>
+        <p class="problem-kicker">The tools to fix this already exist. The gap is distribution + community. That's the work.</p>
+      </div>
+
+      <h3 class="sr-only">Career timeline</h3>
+      <div class="journey-timeline">
+        <div class="tl-item">
+          <div class="tl-year">2014</div>
+          <div class="tl-content">
+            <h4>National Ski Patrol - Blue Hills, MA</h4>
+            <p>Home patrol started here</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2016</div>
+          <div class="tl-content">
+            <h4>Eagle Scout</h4>
+            <p>Rank earned</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2022</div>
+          <div class="tl-content">
+            <h4>BS Electrical Engineering, RIT &middot; $1.5M robotics at PCC</h4>
+            <p>Led automation project, 7x throughput. Entered Web3 in the bear market. Started ZTalent Agency.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2022-2024</div>
+          <div class="tl-content">
+            <h4>Mt Hood, OR &middot; West Coast patrol seasons</h4>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2024</div>
+          <div class="tl-content">
+            <h4>Founded The ZAO</h4>
+            <p>Pivoted from ZTalent Agency to the ZAO (ZTalent Artist Organization) - creator infrastructure for independent artists</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2024</div>
+          <div class="tl-content">
+            <h4>ZAO-Palooza (NYC, NFT NYC) &middot; ZAO-Chella (Miami, Art Basel)</h4>
+            <p>Two ZAO festivals. ZAO-Chella hosted the first IRL WaveWarZ battle + ZAO HOUSE residency</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2025</div>
+          <div class="tl-content">
+            <h4>BCZ YapZ launches &middot; Hermon Mountain patrol &middot; automation tech at a lab</h4>
+            <p>First BCZ YapZ episode with Deepa (GrantOrb) drops Aug 22. Back to Maine; new home mountain.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2026</div>
+          <div class="tl-content">
+            <h4>FarHack Snap winner &middot; ZAO Fractal week 100 &middot; ZABAL Gamez &middot; Maine client work</h4>
+            <p>Won the Snap category at FarHack 2026 with Zlank ($1,000). Fractal governance hits week 100 (May). ZABAL Gamez June-Aug. Maine client work. ZAOstock held Oct 3 in Ellsworth, Maine, seven acts, livestreamed.</p>
+          </div>
+        </div>
+      </div>
+
+      <details class="story">
+        <summary>Read the full story</summary>
+        <div class="story-body">
+          <div class="story-chapter">
+            <p class="ch-label">01 / The Engineer</p>
+            <p>I trained as an electrical engineer (BS EE, RIT, 2022) and went into automation. At PCC Structurals I led a $1.5M robotics project and pushed throughput up 7x. Traditional coding felt rigid to me. Then blockchain showed software could move value directly between people, and that reframed everything.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">02 / The Bear-Market Builder</p>
+            <p>I came into web3 during the 2022 to 2023 bear market. The worst possible timing, which turned out to be the best: the people still building were serious, no tourists. I started ZTalent Agency, then pivoted it into The ZAO (ZTalent Artist Organization) in January 2024 and turned toward creator infrastructure.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">03 / The Problem</p>
+            <p>Streaming pays artists less than a cent a play. Labels take most of the revenue. Platforms own the audience, the social graph, and the algorithm, so when a platform shuts down, artists lose everything, because none of it ever belonged to them. The tools to fix this already exist. The gap is distribution and community.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">04 / The Builder</p>
+            <p>So I built The ZAO. Not a platform, an ecosystem. WaveWarZ for onchain music battles. Two festivals produced, in NYC and Miami. ZAO OS for the Farcaster client, governance, and a research library. 400+ newsletter editions, 120+ open-source repos, and 100+ fractal governance meetings over nearly two years.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">05 / The Connector</p>
+            <p>Then I moved to rural Maine: rich arts culture, almost no blockchain exposure. I connected with local musicians who have been building the scene since the 1980s. ZAOstock is the result, a real music festival in Ellsworth, held on 3 October 2026, not a web3 conference. That is the throughline now: I bring the right people together.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="story">
+        <summary>What I actually built</summary>
+        <div class="story-body">
+          <div class="story-chapter">
+            <p class="ch-label">The ZAO / Founder</p>
+            <p>Founded it and run it: the org, the governance (120+ weekly sessions since 2024), and the ecosystem around it. Members are on Farcaster and Discord. Everything else I build orbits this.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">WaveWarZ / Co-founder, backend</p>
+            <p>Co-founded it and built the backend for agentic onchain music battles on Solana. 1,585 battles and 959 SOL traded as of 28 September 2026, with instant and automatic settlement straight to artists. Cofounders Hurric4n3Ike on lead dev and candytoybox.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">Hermes Orchestrator / Builder</p>
+            <p>Wrote a supervisor framework for AI agents: classify a task, spawn an agent, watch its streaming output, intervene, and learn. Pluggable runner, memory, and pattern adapters. MIT.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">Zlank / Builder</p>
+            <p>Built a no-code Farcaster Snap builder: stack eleven block types, hit deploy, share a feed-native interactive Snap. Next.js 16 plus the Farcaster Snap SDK. Won the Snap category at FarHack 2026.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">Farscout / Builder</p>
+            <p>Built an autonomous Farcaster research scout: it reads casts and channels, triages for novelty, grounds findings in multiple sources, and delivers via Discord slash commands. Claude API plus Discord.js.</p>
+          </div>
+          <div class="story-chapter">
+            <p class="ch-label">ZAOstock / Producer</p>
+            <p>Producing a year-one outdoor community music festival in Ellsworth, Maine, on October 3, 2026. Independent artists, one stage, all day, free to attend. Part of the 9th Annual Art of Ellsworth.</p>
+          </div>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -205,7 +482,7 @@
       <h2>Questions</h2>
       <details open>
         <summary>Who is BetterCallZaal?</summary>
-        <p>BetterCallZaal is Zaal Panthaki, an electrical engineer and open-source builder based in Maine. He is the founder of The ZAO, a decentralized creator ecosystem, and the co-founder of WaveWarZ - building AI-agent infrastructure and creator tools in public across 130+ repositories.</p>
+        <p>BetterCallZaal is Zaal Panthaki, an electrical engineer and open-source builder based in Maine. He is the founder of The ZAO, a decentralized creator ecosystem, and the co-founder of WaveWarZ - building AI-agent infrastructure and creator tools in public across 120+ repositories.</p>
       </details>
       <details>
         <summary>What is The ZAO?</summary>
@@ -217,7 +494,7 @@
       </details>
       <details>
         <summary>What is Zaal's background?</summary>
-        <p>Zaal is an electrical engineer (B.S., RIT, 2022). He led a $1.5M robotics project at PCC Structurals and works in building automation at a biomedical research institution in Maine - the systems discipline behind everything he ships.</p>
+        <p>Zaal is an electrical engineer (B.S., RIT, 2022). He led a $1.5M robotics project at PCC Structurals and works as an automation tech at a lab - the systems discipline behind everything he ships.</p>
       </details>
     </div>
   </section>
@@ -245,7 +522,7 @@
   <script>
     // Progressive enhancement: only hide-then-reveal when JS + IntersectionObserver exist.
     if ('IntersectionObserver' in window) {
-      var targets = document.querySelectorAll('body > section > .container');
+      var targets = document.querySelectorAll('body > section:not(.moved) > .container');
       targets.forEach(function (el) { el.classList.add('fade-in'); });
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {

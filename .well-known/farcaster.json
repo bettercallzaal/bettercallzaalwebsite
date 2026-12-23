@@ -11,14 +11,20 @@
     "iconUrl": "https://bettercallzaal.com/assets/icon.png",
     "splashImageUrl": "https://bettercallzaal.com/assets/icon.png",
     "splashBackgroundColor": "#0a0a1a",
-    "subtitle": "AI agents for artists",
-    "description": "I build open-source AI-agent infrastructure and creator tools that return margin, data & IP to independent artists. Got a problem? BetterCallZaal.",
+    "subtitle": "Authentic automation",
+    "description": "Authentic automation for creatives. The machine does the busywork. A person does the creating, and puts their name on it.",
     "primaryCategory": "social",
-    "tags": ["open-source", "web3", "music", "artists", "builder"],
-    "heroImageUrl": "https://bettercallzaal.com/assets/icon.png",
-    "tagline": "Ownership, back to artists",
+    "tags": [
+      "automation",
+      "creators",
+      "music",
+      "podcast",
+      "opensource"
+    ],
+    "heroImageUrl": "https://bettercallzaal.com/assets/og/share.png",
+    "tagline": "Automation for creatives",
     "ogTitle": "BetterCallZaal",
-    "ogDescription": "Open-source infrastructure returning ownership to independent artists.",
-    "ogImageUrl": "https://bettercallzaal.com/assets/icon.png"
+    "ogDescription": "Authentic automation for creatives.",
+    "ogImageUrl": "https://bettercallzaal.com/assets/og/share.png"
   }
 }
