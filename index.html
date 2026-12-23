@@ -54,7 +54,6 @@
     h1 { font-size: clamp(1.85rem, 8.9vw, 3.5rem); font-weight: 800; letter-spacing: -.015em; }
     h1 span { display: block; color: var(--orange); }
     .main-line { margin-top: 1.1rem; font-size: 1.3rem; line-height: 1.4; font-weight: 500; }
-    .pending { display: none; margin-top: .5rem; font-size: .8rem; font-weight: 600; color: var(--gold); border: 1px dashed var(--gold); border-radius: 6px; padding: .2rem .55rem; }
     .pledge { margin-top: 1rem; color: var(--muted); }
     .actions { display: grid; gap: .65rem; margin-top: 1.6rem; }
     .btn { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: .7rem 1.2rem; border-radius: 10px; font-weight: 600; text-decoration: none; text-align: center; border: 2px solid var(--line); }
@@ -116,7 +115,6 @@
   <div class="wrap hero" id="about">
     <h1>Authentic automation <span>for creatives.</span></h1>
     <p class="main-line">I automate the busywork, so your work still sounds like you.</p>
-    <p class="pending" id="pending">Preview note: the line above is waiting for Zaal's yes</p>
     <p class="pledge">The machine does the busywork. A person does the creating, and puts their name on it. Creatives means artists and small businesses alike.</p>
     <div class="actions">
       <a class="btn btn-main" href="#work">Work with me</a>
@@ -237,11 +235,6 @@
   </footer>
 
   <script>
-    // The main line is not confirmed yet: mark it everywhere except the live domain.
-    if (!/(^|\.)bettercallzaal\.com$/.test(location.hostname)) {
-      document.getElementById('pending').style.display = 'inline-block';
-    }
-
     (function () {
       var form = document.getElementById('contact');
       var button = form.querySelector('button');
