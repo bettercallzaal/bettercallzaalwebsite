@@ -1,33 +1,37 @@
 # BetterCallZaal
 
-> Personal site of Zaal Panthaki (BetterCallZaal)  -  founder of The ZAO, co-founder of WaveWarZ. Open-source builder of AI-agent infrastructure and creator tools that return margin, data & IP to independent artists. 130+ public repos, built in public from Maine, USA.
+> Zaal Panthaki (BetterCallZaal). Authentic automation for creatives, which means artists and small businesses alike. The machine does the busywork. A person does the creating, and puts their name on it.
 
-The brand constellation: BetterCallZaal (personal brand + consulting) -> The ZAO (parent artist organization, about 190 members, 120+ weekly sessions since 2024) -> ZABAL (product layer: games, AI agents, $ZABAL token on Base).
-
-The mission: streaming pays artists less than a cent a play and labels take most of the revenue. The ZAO ecosystem builds open-source (MIT) infrastructure so independent artists own their margin, data, and IP.
+Founder of The ZAO, co-founder of WaveWarZ, host of BCZ YapZ. Automation tech at a lab.
 
 ## Main pages
 
-- [Context boxes](https://context.thezao.com/): AI-readable ZAO context; source is the zao-icm repo, boxes/
+- [Home](https://bettercallzaal.com/): what Zaal does, two examples, the show, how to work with him, projects
+- [Story and timeline](https://bettercallzaal.com/history/): background, dated
+- [Portfolio](https://bettercallzaal.com/portfolio/): case studies, more work, what people say
+- [Resume](https://bettercallzaal.com/resume/): full CV
+- [Projects catalog](https://bettercallzaal.com/projects/): open-source projects
+- [Brand kit](https://bettercallzaal.com/kit.html): brands across the ecosystem (machine-readable at /brands.json)
+- [Context boxes](https://context.thezao.com/): AI-readable ZAO context
+- [Nexus](https://nexus.thezao.com/): public links across the ecosystem
 
-- [Home](https://bettercallzaal.com/): who Zaal is, portfolio, testimonials, contact
-- [Resume](https://bettercallzaal.com/resume/): full CV  -  BS EE (RIT 2022), $1.5M robotics at PCC Structurals, building automation work, founder history
-- [Projects catalog](https://bettercallzaal.com/projects/): 60 open-source projects
-- [Brand kit](https://bettercallzaal.com/kit.html): 31 brands across the ecosystem (machine-readable at /brands.json)
-- [Nexus](https://nexus.thezao.com/): every public link across the ecosystem (479 links)
+## The show
 
-## Key projects
+- [BCZ YapZ](https://bczyapz.com): long-form interviews with creators, founders and the people building what comes next
+- [Come on the show](https://bczyapz.com/subscribe#guest)
 
-- [The ZAO](https://thezao.com): parent artist organization and impact network
-- [WaveWarZ](https://wavewarz.com): agentic music battles on Solana  -  1,581 battles, 959.08 SOL traded, instant onchain artist payouts
-- [ZAOstock](https://bettercallzaal.com/zaostock/): year-1 community music festival  -  Oct 3, 2026, Ellsworth, Maine, free to attend
-- [Hermes Orchestrator](https://github.com/bettercallzaal/hermes-orchestrator): supervisor framework for AI agents (MIT)
-- [Zlank](https://github.com/bettercallzaal/zlank): no-code Farcaster Snap builder  -  won the Snap category at FarHack 2026
-- [Daily newsletter](https://paragraph.com/@thezao): 386 editions, building in public
+## Projects
+
+- [The ZAO](https://thezao.com): a community of creators and builders
+- [Sparkz](https://trysparkz.com): the home for The ZAO's projects
+- [WaveWarZ](https://wavewarz.com): live music battles where artists get paid
+- [ZAOstock](https://zaostock.com): free music festival in Ellsworth, Maine, held 3 October 2026
+- [ZAO learns about Zoroastrianism](https://bettercallzaal.github.io/zao-learns-zoroastrianism/): questions and answers
+- [The ZAO newsletter](https://blog.thezao.com): built in public
 
 ## Contact
 
-- Email via https://bettercallzaal.com/#contact
-- Farcaster: https://farcaster.xyz/zaal (FID 19640)
+- Email: info@thezao.com
+- Farcaster: https://farcaster.xyz/zaal
 - GitHub: https://github.com/bettercallzaal
 - X: https://x.com/bettercallzaal
