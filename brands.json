@@ -280,12 +280,12 @@
     },
     {
       "id": "nextzaoville",
-      "name": "NextZAOville",
+      "name": "ZAOville",
       "tag": "Festival · DMV 2026",
       "tagColor": "pink",
       "status": "building",
       "category": "festivals",
-      "blurb": "DMV chapter of ZAO Festivals, co-hosted with DCoop (The VEC). July 2026. Cross-promoted across the ZAO Festivals series. Early lineup: PROF!T, ELYVN, more.",
+      "blurb": "DMV chapter of ZAO Festivals, co-hosted with DCoop (The VEC). The first one ran in Laurel, Maryland in July 2026. ZAOville v2 is upcoming.",
       "founded": "2026",
       "audience": "DMV music community + ZAO ecosystem",
       "monetization": "TBD; ZAOstock model expected",
@@ -298,7 +298,7 @@
       "plugIn": {
         "collab": {
           "label": "Co-host (DMV music orgs)",
-          "url": "mailto:info@thezao.com?subject=NextZAOville"
+          "url": "mailto:info@thezao.com?subject=ZAOville%20v2"
         },
         "contact": "info@thezao.com"
       }
