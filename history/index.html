@@ -63,8 +63,8 @@
     body { background: var(--bg); color: var(--text); font-family: 'Outfit', sans-serif; font-weight: 300; line-height: 1.6; min-height: 100vh; overflow-x: hidden; }
     .container { max-width: 880px; margin: 0 auto; padding: 0 1.25rem; }
     nav { position: sticky; top: 0; background: rgba(10,10,26,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); z-index: 50; }
-    nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 0.85rem; padding-bottom: 0.85rem; }
-    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; }
+    nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 0.35rem; padding-bottom: 0.35rem; }
+    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; display: inline-flex; align-items: center; min-height: 44px; }
     nav a:hover { color: var(--text); }
     nav .brand { font-family: 'Syne', sans-serif; font-weight: 800; color: var(--text); letter-spacing: 0.02em; }
     nav .brand .accent { color: var(--accent); }
@@ -122,7 +122,7 @@
     .cta-secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
 
     footer { padding: 2.5rem 0; color: var(--text-dim); font-size: 0.85rem; text-align: center; }
-    footer a { color: var(--text-muted); text-decoration: none; margin: 0 0.6rem; }
+    footer a { color: var(--text-muted); text-decoration: none; margin: 0 0.6rem; display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; }
     footer a:hover { color: var(--text); }
 
     /* Scroll-triggered reveal (added via JS, so no-JS visitors still see everything) */
@@ -470,7 +470,7 @@
           </div>
           <div class="story-chapter">
             <p class="ch-label">ZAOstock / Producer</p>
-            <p>Producing a year-one outdoor community music festival in Ellsworth, Maine, on October 3, 2026. Independent artists, one stage, all day, free to attend. Part of the 9th Annual Art of Ellsworth.</p>
+            <p>Produced a year-one outdoor community music festival in Ellsworth, Maine, on October 3, 2026. Seven acts, one stage, free to attend. Part of the 9th Annual Art of Ellsworth.</p>
           </div>
         </div>
       </details>
