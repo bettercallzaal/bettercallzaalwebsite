@@ -240,7 +240,7 @@
       <div class="eyebrow">Portfolio</div>
       <h1>Zaal Panthaki</h1>
       <p class="title">Community, events and creator-economy operator - Maine, USA - remote</p>
-      <p class="summary">Four things I have built and run: a <strong>free music festival</strong>, an <strong>onchain battle platform</strong>, a <strong>build event for creators</strong>, and the <strong>community</strong> behind all of them. Each one is below with the problem, my role, what I did and what came of it. For the short version, read my <a href="/resume/">resume</a>.</p>
+      <p class="summary">Four things I have built or co-founded: a <strong>free music festival</strong>, an <strong>onchain battle platform</strong>, a <strong>build event for creators</strong>, and the <strong>community</strong> behind all of them. Each one is below with the problem, my role, what I did and what came of it. For the short version, read my <a href="/resume/">resume</a>.</p>
       <p class="open-to"><b>Open to:</b> salaried, fully remote roles</p>
       <p class="summary">Explore more software work in the <a href="/projects/">open-source catalog</a>, the <a href="/dev-hub">ZAO Dev Hub</a>, and the <a href="https://bettercallzaal.github.io/zao-repos/" target="_blank" rel="noopener">public repository dashboard</a>.</p>
       <div class="jump">
@@ -283,22 +283,21 @@
         <summary>
           <div class="kicker">Onchain</div>
           <h3>WaveWarZ</h3>
-          <p class="blurb">An onchain music-battle platform on Solana where two songs go head to head, listeners back one, and the losing artist is still paid. I am a co-founder on the ZAO side and built the analytics layer that explains its money.</p>
+          <p class="blurb">An onchain music-battle platform on Solana where two songs go head to head, listeners back one, and the losing artist is still paid. I am a co-founder on the ZAO side, working on the protocol, so anyone can use the backend, and on building the ecosystem. Hurric4n3Ike built the backend and candytoybox made the public analytics.</p>
         </summary>
         <div class="body">
-          <!-- Note: the resume PR says "built the backend" for WaveWarZ; this page says analytics layer, which is what the sources show. Reconcile one way or the other. -->
           <h4>Problem</h4>
           <p>Independent artists mostly compete for exposure and get nothing if they lose, and streaming pays fractions of a cent per play. WaveWarZ is built around a different structure: every battle pays both artists, and listeners who read the music well can earn from it. A platform that handles money has to be explainable. Press, grant reviewers and artists outside crypto need a plain account of where each unit of SOL goes, and that account has to match the chain. The platform also needed an audience and a supply of artists, and I had a community to offer both.</p>
           <h4>My role</h4>
-          <ul><li>Co-founder of WaveWarZ on the ZAO side, alongside the platform developer and the design and marketing lead.</li><li>Owner of wwtracker, the analytics repo that reads the program and treasury on Solana mainnet and decodes it instruction by instruction.</li><li>Owner of the ZAO-side connection: ZAO members and events feed the platform, and the platform's battles feed ZAO programs.</li><li>I directed agent lanes to do much of the repository work, under a rule that held: pull requests only, and I merge.</li></ul>
+          <ul><li>Co-founder of WaveWarZ on the ZAO side, alongside Hurric4n3Ike and candytoybox.</li><li>Owner of wwtracker, my own tracker, separate from candytoybox's public analytics. It reads the program and treasury on Solana mainnet and decodes it instruction by instruction.</li><li>Owner of the ZAO-side connection: ZAO members and events feed the platform, and the platform's battles feed ZAO programs.</li><li>I directed agent lanes to do much of the repository work, under a rule that held: pull requests only, and I merge.</li></ul>
           <h4>What I built and ran</h4>
           <ul><li>wwtracker, a Next.js dashboard showing the treasury, the fee model, a business ledger and the decoded program.</li><li>A check of the whitepaper's fee claim against onchain instruction data from Dune, written up in plain words with what it covers and what it does not.</li><li>A published finding that platform revenue ran higher than artist payouts, and that the gap came from battle-launch fees rather than trading fees. I put that tension on the page instead of hiding it.</li><li>A stats API contract so partner sites can embed platform data.</li><li>A staleness gate that warns and then fails when data gets old, and a rule for corrections: a retired figure goes into a superseded-figures test so a fix cannot reach one page and miss another.</li><li>Weekly battle programming, an artist onboarding guide, a clippers guide, a press kit, and a platform explainer written as the link to send to press and grant reviewers.</li><li>WaveWarZ as the settlement venue for the ZABAL Gamez finals.</li></ul>
           <h4>Outcome</h4>
-          <ul><li>A public explanation of the economics that can be handed to a skeptical reader, awkward part included.</li><li>A deployed analytics layer on top of the program.</li><li>The pays-both-artists mechanic has been tested in public with real battles on Solana mainnet, starting with a live battle at ZAO-CHELLA in December 2024.</li><li>The platform has served as the settlement venue for a second ZAO program.</li></ul>
+          <ul><li>A public explanation of the economics that can be handed to a skeptical reader, awkward part included.</li><li>wwtracker, deployed as a dashboard on top of the program.</li><li>The pays-both-artists mechanic has been tested in public with real battles on Solana mainnet, starting with a live battle at ZAO-CHELLA in December 2024.</li><li>The platform has served as the settlement venue for a second ZAO program.</li></ul>
           <h4>Skills shown</h4>
           <div class="chips"><span class="chip">Onchain coordination</span><span class="chip">Creator economy</span><span class="chip">Community</span><span class="chip">DevRel</span><span class="chip">Data quality</span><span class="chip">AI-agent ops</span></div>
           <h4>Links</h4>
-          <ul><li><a href="https://wavewarz.info" target="_blank" rel="noopener">wavewarz.info</a></li><li><a href="https://wwtracker.vercel.app" target="_blank" rel="noopener">Live analytics</a></li><li><a href="/wavewarz/" target="_blank" rel="noopener">WaveWarZ on this site</a></li><li><a href="https://zabalgamez.com/results" target="_blank" rel="noopener">ZABAL Gamez finals record</a></li></ul>
+          <ul><li><a href="https://wavewarz.info" target="_blank" rel="noopener">wavewarz.info</a></li><li><a href="https://wwtracker.vercel.app" target="_blank" rel="noopener">wwtracker dashboard</a></li><li><a href="/wavewarz/" target="_blank" rel="noopener">WaveWarZ on this site</a></li><li><a href="https://zabalgamez.com/results" target="_blank" rel="noopener">ZABAL Gamez finals record</a></li></ul>
         </div>
       </details>
       
