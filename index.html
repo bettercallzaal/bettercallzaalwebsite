@@ -39,44 +39,79 @@
     html { scroll-behavior: smooth; }
     body { background: var(--bg); color: var(--text); font: 400 1.0625rem/1.55 'Outfit', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
     a { color: inherit; }
+    img { display: block; max-width: 100%; height: auto; }
     a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
-    .wrap { max-width: 640px; margin: 0 auto; padding: 0 1.25rem; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+    .narrow { max-width: 640px; }
     .skip { position: absolute; left: -9999px; background: var(--orange); color: var(--bg); padding: .5rem 1rem; font-weight: 600; }
     .skip:focus { left: 0; top: 0; z-index: 2; }
     h1, h2, h3 { font-family: 'Syne', system-ui, sans-serif; line-height: 1.12; text-wrap: balance; }
 
-    header.top { display: flex; align-items: center; gap: .75rem; padding-top: 1.25rem; }
+    header.top { display: flex; align-items: center; gap: .75rem; padding-top: 1rem; }
     header.top img { width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--orange); }
     header.top p { font-size: .95rem; color: var(--muted); line-height: 1.3; }
     header.top b { display: block; color: var(--text); font: 700 1.05rem 'Syne', system-ui, sans-serif; }
 
-    .hero { padding-top: 1.75rem; padding-bottom: 2.75rem; }
-    h1 { font-size: clamp(1.85rem, 8.9vw, 3.5rem); font-weight: 800; letter-spacing: -.015em; }
+    .hero { display: grid; gap: 1rem; padding-top: 1.25rem; padding-bottom: 2.5rem; }
+    h1 { font-size: clamp(1.75rem, 8.2vw, 3rem); font-weight: 800; letter-spacing: -.015em; }
     h1 span { display: block; color: var(--orange); }
-    .main-line { margin-top: 1.1rem; font-size: 1.3rem; line-height: 1.4; font-weight: 500; }
-    .pledge { margin-top: 1rem; color: var(--muted); }
-    .actions { display: grid; gap: .65rem; margin-top: 1.6rem; }
+    .main-line { font-size: 1.2rem; line-height: 1.35; font-weight: 500; }
+    .pledge { color: var(--muted); }
+    .actions { display: grid; gap: .65rem; margin-top: .4rem; }
     .btn { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: .7rem 1.2rem; border-radius: 10px; font-weight: 600; text-decoration: none; text-align: center; border: 2px solid var(--line); }
     .btn-main { background: var(--orange); border-color: var(--orange); color: #0b0b0e; }
     .btn-alt { border-color: var(--cyan); color: var(--cyan); }
-    @media (min-width: 520px) { .actions { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 520px) { .actions { grid-template-columns: 1fr 1fr; max-width: 640px; } }
 
-    section { padding-top: 2.75rem; padding-bottom: 2.75rem; border-top: 1px solid var(--line); scroll-margin-top: 0; }
-    h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: .75rem; }
-    .lead { color: var(--muted); margin-bottom: 1.5rem; }
+    .feature { position: relative; display: block; text-decoration: none; background: var(--surface); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+    .feature img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .feature .cap { display: grid; grid-template-columns: 1fr auto; gap: .1rem .75rem; align-items: center; padding: .7rem .95rem .8rem; }
+    .feature small { grid-column: 1 / -1; font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
+    .feature b { font: 700 1.1rem/1.2 'Syne', system-ui, sans-serif; }
+    .feature i { display: inline-flex; align-items: center; gap: .45rem; font-style: normal; font-weight: 600; color: var(--cyan); white-space: nowrap; }
+    .feature i::before { content: ""; border-style: solid; border-width: 7px 0 7px 11px; border-color: transparent transparent transparent var(--cyan); }
 
-    .example { background: var(--surface); border-radius: 14px; overflow: hidden; margin-bottom: 1rem; }
+    @media (min-width: 900px) {
+      .hero { grid-template-columns: 1fr minmax(0, 520px); column-gap: 3rem; align-items: start; padding-top: 2.75rem; padding-bottom: 3.5rem; }
+      .hero > * { grid-column: 1; }
+      .hero .feature { grid-column: 2; grid-row: 1 / span 5; align-self: center; }
+      .main-line { font-size: 1.4rem; }
+    }
+
+    section { padding-top: 2.5rem; padding-bottom: 2.75rem; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: .6rem; }
+    .lead { color: var(--muted); margin-bottom: 1.1rem; }
+
+    .wall { background: #0d0d13; }
+    .wall-head { display: grid; gap: .25rem; margin-bottom: 1rem; }
+    .wall-head .lead { margin-bottom: 0; }
+    .newest { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--gold); }
+    ul.covers { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+    ul.covers a { display: block; height: 100%; text-decoration: none; background: var(--surface); border-radius: 10px; overflow: hidden; border: 1px solid var(--line); transition: transform .15s ease, border-color .15s ease; }
+    ul.covers img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    ul.covers span { display: block; padding: .4rem .6rem .5rem; font-size: .88rem; line-height: 1.25; }
+    ul.covers em { font-style: normal; font-weight: 700; color: var(--gold); margin-right: .35rem; }
+    ul.covers a:hover, ul.covers a:focus-visible { transform: translateY(-3px); border-color: var(--gold); }
+    ul.covers li.all a { display: grid; place-content: center; text-align: center; padding: .75rem; background: var(--gold); color: #14110a; border-color: var(--gold); font: 700 1.05rem/1.2 'Syne', system-ui, sans-serif; min-height: 100%; }
+    ul.covers li.all a:focus-visible { outline-color: var(--text); }
+    ul.covers li:nth-child(n+12):not(.all) { display: none; }
+    .wall .actions { margin-top: 1.25rem; }
+    @media (min-width: 640px) { ul.covers { grid-template-columns: repeat(3, 1fr); } ul.covers li:nth-child(n+12):not(.all) { display: block; } }
+    @media (min-width: 900px) { ul.covers { grid-template-columns: repeat(4, 1fr); gap: .8rem; } }
+    @media (min-width: 1100px) { ul.covers { grid-template-columns: repeat(6, 1fr); } }
+
+    .pair { display: grid; gap: 1rem; }
+    @media (min-width: 800px) { .pair { grid-template-columns: 1fr 1fr; } }
+    .example { background: var(--surface); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .example .shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .example .editions { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--line); }
+    .example .editions a { display: block; }
+    .example .editions img { width: 100%; }
     .example h3 { font-size: 1.15rem; padding: 1.1rem 1.15rem .9rem; }
     .example dl > div { display: grid; grid-template-columns: 5.6rem 1fr; gap: .75rem; padding: .8rem 1.15rem; border-top: 1px solid var(--line); }
     .example dt { font-weight: 600; font-size: .9rem; color: var(--cyan); }
     .example dt.me { color: var(--orange); }
-    .example > a { display: flex; align-items: center; min-height: 48px; padding: 0 1.15rem; border-top: 1px solid var(--line); font-weight: 600; }
-
-    .yapz { background: var(--gold); color: #14110a; border-top: 0; }
-    .yapz .lead { color: #3b3214; }
-    .yapz .btn-main { background: #14110a; border-color: #14110a; color: var(--gold); }
-    .yapz .btn-alt { border-color: #14110a; color: #14110a; }
-    .yapz a:focus-visible { outline-color: #14110a; }
+    .example > a { display: flex; align-items: center; min-height: 48px; padding: 0 1.15rem; border-top: 1px solid var(--line); font-weight: 600; margin-top: auto; }
 
     ol.steps { list-style: none; counter-reset: s; margin-bottom: 1.5rem; }
     ol.steps li { counter-increment: s; display: grid; grid-template-columns: 2.25rem 1fr; padding: .7rem 0; }
@@ -90,23 +125,39 @@
     .done { display: none; margin-top: 1.5rem; color: var(--cyan); font-weight: 600; }
     .fail { display: none; margin-top: .75rem; color: var(--gold); }
 
-    ul.projects { list-style: none; }
-    ul.projects a { display: block; padding: .95rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
-    ul.projects b { display: block; font: 700 1.1rem 'Syne', system-ui, sans-serif; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 4px; }
-    ul.projects span { color: var(--muted); font-size: .97rem; }
+    ul.projects { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+    ul.projects a { display: flex; flex-direction: column; height: 100%; text-decoration: none; background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid var(--line); transition: transform .15s ease, border-color .15s ease; }
+    ul.projects a:hover, ul.projects a:focus-visible { transform: translateY(-3px); border-color: var(--orange); }
+    ul.projects .pic { position: relative; aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden; }
+    ul.projects .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    ul.projects .pic.logo img { object-fit: contain; }
+    ul.projects .pic.zao { background: #04244b; }
+    ul.projects .pic.ww { background: #0b0b12; }
+    ul.projects .pic.ww img { inset: 8%; width: 84%; height: 84%; }
+    ul.projects li:last-child { grid-column: 1 / -1; }
+    ul.projects li:last-child .pic { aspect-ratio: 16 / 4; }
+    ul.projects .pic.ask { background: var(--gold); color: #14110a; font: 800 1.35rem/1.1 'Syne', system-ui, sans-serif; text-align: center; padding: .5rem; }
+    ul.projects b { display: block; font: 700 1.05rem 'Syne', system-ui, sans-serif; padding: .7rem .8rem .15rem; }
+    ul.projects span.say { display: block; color: var(--muted); font-size: .9rem; line-height: 1.35; padding: 0 .8rem .85rem; }
+    @media (min-width: 640px) { ul.projects { grid-template-columns: repeat(3, 1fr); } ul.projects li:last-child { grid-column: auto; } ul.projects li:last-child .pic { aspect-ratio: 16 / 9; } }
+    @media (min-width: 1000px) { ul.projects { grid-template-columns: repeat(5, 1fr); } }
     .more { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: 1.25rem; }
     .more a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
 
     footer { border-top: 1px solid var(--line); padding-top: 1.5rem; padding-bottom: 2.5rem; font-size: .93rem; color: var(--muted); }
     footer div { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      ul.covers a, ul.projects a { transition: none; }
+      ul.covers a:hover, ul.covers a:focus-visible, ul.projects a:hover, ul.projects a:focus-visible { transform: none; }
+    }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="wrap top">
-    <img src="/assets/pfp.jpeg" alt="Illustrated portrait of Zaal" width="52" height="52">
+    <img src="/assets/home/pfp-112.webp" alt="Illustrated portrait of Zaal" width="52" height="52">
     <p><b>Zaal Panthaki</b>BetterCallZaal. Automation tech at a lab.</p>
   </header>
 
@@ -115,6 +166,10 @@
   <div class="wrap hero" id="about">
     <h1>Authentic automation <span>for creatives.</span></h1>
     <p class="main-line">I automate the busywork, so your work still sounds like you.</p>
+    <a class="feature" href="https://bczyapz.com/ep/33" target="_blank" rel="noopener">
+      <img src="/assets/home/ep-33-720.webp" srcset="/assets/home/ep-33-360.webp 360w, /assets/home/ep-33-720.webp 720w" sizes="(min-width: 900px) 520px, calc(100vw - 2.5rem)" width="720" height="405" alt="Cover of BCZ YapZ episode 33, dated 8 December 2026: Zaal with Tom from Jub Jub" fetchpriority="high">
+      <span class="cap"><small>On my show, BCZ YapZ</small><b>Episode 33: Tom from Jub Jub</b><i>Watch, 23 min</i></span>
+    </a>
     <p class="pledge">The machine does the busywork. A person does the creating, and puts their name on it. Creatives means artists and small businesses alike.</p>
     <div class="actions">
       <a class="btn btn-main" href="#work">Work with me</a>
@@ -122,12 +177,55 @@
     </div>
   </div>
 
+  <section id="yapz" class="wall" aria-labelledby="yapz-h">
+    <div class="wrap">
+      <div class="wall-head">
+        <h2 id="yapz-h">Come on the show</h2>
+        <p class="lead">BCZ YapZ, my long-form interview show. Tap a cover to watch.</p>
+        <p><a class="newest" href="https://bczyapz.com/ep/35" target="_blank" rel="noopener">Newest: episode 35, Aaron from EAT</a></p>
+      </div>
+      <ul class="covers">
+        <li><a href="https://bczyapz.com/ep/31" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-31-360.webp" width="360" height="202" alt="Cover of episode 31: IMan Afrikah, SongChainn"><span><em>31</em>IMan Afrikah</span></a></li>
+        <li><a href="https://bczyapz.com/ep/30" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-30-360.webp" width="360" height="202" alt="Cover of episode 30: Gneric Vibez"><span><em>30</em>Gneric Vibez</span></a></li>
+        <li><a href="https://bczyapz.com/ep/29" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-29-360.webp" width="360" height="202" alt="Cover of episode 29: Moses, PolyRaiders"><span><em>29</em>Moses</span></a></li>
+        <li><a href="https://bczyapz.com/ep/28" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-28-360.webp" width="360" height="202" alt="Cover of episode 28: Krem Beats"><span><em>28</em>Krem Beats</span></a></li>
+        <li><a href="https://bczyapz.com/ep/27" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-27-360.webp" width="360" height="202" alt="Cover of episode 27: S.R. Chappell"><span><em>27</em>S.R. Chappell</span></a></li>
+        <li><a href="https://bczyapz.com/ep/26" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-26-360.webp" width="360" height="202" alt="Cover of episode 26: Retrospect"><span><em>26</em>Retrospect</span></a></li>
+        <li><a href="https://bczyapz.com/ep/25" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-25-360.webp" width="360" height="202" alt="Cover of episode 25: Alaskan Magpie, Shiny Things"><span><em>25</em>Alaskan Magpie</span></a></li>
+        <li><a href="https://bczyapz.com/ep/24" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-24-360.webp" width="360" height="202" alt="Cover of episode 24: Slava, Base Rooms"><span><em>24</em>Slava</span></a></li>
+        <li><a href="https://bczyapz.com/ep/23" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-23-360.webp" width="360" height="202" alt="Cover of episode 23: Gabriel, Found Some"><span><em>23</em>Gabriel</span></a></li>
+        <li><a href="https://bczyapz.com/ep/22" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-22-360.webp" width="360" height="202" alt="Cover of episode 22: Gigi, Lit Studio"><span><em>22</em>Gigi</span></a></li>
+        <li><a href="https://bczyapz.com/ep/21" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-21-360.webp" width="360" height="202" alt="Cover of episode 21: Danny, P2E Inferno"><span><em>21</em>Danny</span></a></li>
+        <li><a href="https://bczyapz.com/ep/20" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-20-360.webp" width="360" height="202" alt="Cover of episode 20: Erik and Jonathan, Fotocaster"><span><em>20</em>Erik and Jonathan</span></a></li>
+        <li><a href="https://bczyapz.com/ep/19" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-19-360.webp" width="360" height="202" alt="Cover of episode 19: Kenny, POIDH"><span><em>19</em>Kenny</span></a></li>
+        <li><a href="https://bczyapz.com/ep/18" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-18-360.webp" width="360" height="202" alt="Cover of episode 18: Andy Minton, Hangry Animals"><span><em>18</em>Andy Minton</span></a></li>
+        <li><a href="https://bczyapz.com/ep/16" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-16-360.webp" width="360" height="202" alt="Cover of episode 16: Jack Dishman, Clanker"><span><em>16</em>Jack Dishman</span></a></li>
+        <li><a href="https://bczyapz.com/ep/15" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-15-360.webp" width="360" height="202" alt="Cover of episode 15: Nikoline Arns, Hubs Network"><span><em>15</em>Nikoline Arns</span></a></li>
+        <li><a href="https://bczyapz.com/ep/14" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-14-360.webp" width="360" height="202" alt="Cover of episode 14: Jordan, Ryft"><span><em>14</em>Jordan</span></a></li>
+        <li><a href="https://bczyapz.com/ep/13" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-13-360.webp" width="360" height="202" alt="Cover of episode 13: Ali, Inflynce"><span><em>13</em>Ali</span></a></li>
+        <li><a href="https://bczyapz.com/ep/12" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-12-360.webp" width="360" height="202" alt="Cover of episode 12: Saltorious.eth, Among Traitors"><span><em>12</em>Saltorious.eth</span></a></li>
+        <li><a href="https://bczyapz.com/ep/11" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-11-360.webp" width="360" height="202" alt="Cover of episode 11: Roaring Sensei"><span><em>11</em>Roaring Sensei</span></a></li>
+        <li><a href="https://bczyapz.com/ep/10" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-10-360.webp" width="360" height="202" alt="Cover of episode 10: Juliano, Pinetree"><span><em>10</em>Juliano</span></a></li>
+        <li><a href="https://bczyapz.com/ep/9" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-9-360.webp" width="360" height="202" alt="Cover of episode 9: SNAX, Pizza DAO"><span><em>9</em>SNAX</span></a></li>
+        <li><a href="https://bczyapz.com/ep/8" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/ep-8-360.webp" width="360" height="202" alt="Cover of episode 8: Diviflyy, Empire Builder"><span><em>8</em>Diviflyy</span></a></li>
+        <li class="all"><a href="https://bczyapz.com" target="_blank" rel="noopener">Every episode at bczyapz.com</a></li>
+      </ul>
+      <p class="lead" style="margin-top:1.25rem;margin-bottom:0">If you are building something, the door is open.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="https://bczyapz.com/subscribe#guest" target="_blank" rel="noopener">Come on the show</a>
+        <a class="btn btn-alt" href="https://bczyapz.com" target="_blank" rel="noopener">Listen first</a>
+      </div>
+    </div>
+  </section>
+
   <section id="examples" aria-labelledby="examples-h">
     <div class="wrap">
       <h2 id="examples-h">What that looks like</h2>
       <p class="lead">Two I run for my own work.</p>
 
+      <div class="pair">
       <article class="example">
+        <div class="shot"><img loading="lazy" decoding="async" src="/assets/home/yapz-show-640.webp" width="640" height="360" alt="BCZ YapZ show art: BetterCallZaal, founder of The ZAO"></div>
         <h3>My podcast, BCZ YapZ</h3>
         <dl>
           <div><dt>Machine</dt><dd>A script writes the first draft of the social posts for an episode. It never posts them.</dd></div>
@@ -137,6 +235,12 @@
       </article>
 
       <article class="example">
+        <ul class="editions" aria-label="Latest editions">
+          <li><a href="https://blog.thezao.com/zm-day-356-aaron-eat" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/newsletter-day-356-480.webp" width="480" height="320" alt="Newsletter cover, Year of the ZABAL day 356: Aaron Rafferty on EAT"></a></li>
+          <li><a href="https://blog.thezao.com/zm-day-355-iman-afrikah-creator-award" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/newsletter-day-355-480.webp" width="480" height="320" alt="Newsletter cover, day 355: IMan Afrikah, ZAO Creator Award"></a></li>
+          <li><a href="https://blog.thezao.com/zm-day-353-ohnahji-creator-award" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/newsletter-day-353-480.webp" width="480" height="320" alt="Newsletter cover, day 353: Ohnahji, ZAO Creator Award"></a></li>
+          <li><a href="https://blog.thezao.com/zm-day-352" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="/assets/home/newsletter-day-352-480.webp" width="480" height="320" alt="Newsletter cover, Year of the ZABAL day 352"></a></li>
+        </ul>
         <h3>The ZAO newsletter</h3>
         <dl>
           <div><dt>Machine</dt><dd>Checks the links in a draft, and copies each published edition onto our own site.</dd></div>
@@ -144,22 +248,12 @@
         </dl>
         <a href="https://blog.thezao.com" target="_blank" rel="noopener">Read it at blog.thezao.com</a>
       </article>
-    </div>
-  </section>
-
-  <section id="yapz" class="yapz" aria-labelledby="yapz-h">
-    <div class="wrap">
-      <h2 id="yapz-h">Come on the show</h2>
-      <p class="lead">BCZ YapZ is my long-form interview show with creators, founders and the people building what comes next. If you are building something, the door is open.</p>
-      <div class="actions">
-        <a class="btn btn-main" href="https://bczyapz.com/subscribe#guest" target="_blank" rel="noopener">Come on the show</a>
-        <a class="btn btn-alt" href="https://bczyapz.com" target="_blank" rel="noopener">Listen first</a>
       </div>
     </div>
   </section>
 
   <section id="work" aria-labelledby="work-h">
-    <div class="wrap" id="build-session">
+    <div class="wrap narrow" id="build-session">
       <h2 id="work-h">How to work with me</h2>
       <ol class="steps">
         <li>Tell me the one thing that is eating your time.</li>
@@ -189,11 +283,11 @@
     <div class="wrap">
       <h2 id="projects-h">Projects</h2>
       <ul class="projects">
-        <li><a href="https://thezao.com" target="_blank" rel="noopener"><b>The ZAO</b><span>A community of creators and builders that I founded.</span></a></li>
-        <li><a href="https://trysparkz.com" target="_blank" rel="noopener"><b>Sparkz</b><span>The home for The ZAO's projects, where people back the work for free.</span></a></li>
-        <li><a href="https://wavewarz.com" target="_blank" rel="noopener"><b>WaveWarZ</b><span>Live music battles where artists get paid. I am a co-founder.</span></a></li>
-        <li><a href="https://zaostock.com" target="_blank" rel="noopener"><b>ZAOstock</b><span>A free music festival in Ellsworth, Maine, held 3 October 2026.</span></a></li>
-        <li><a href="https://bettercallzaal.github.io/zao-learns-zoroastrianism/" target="_blank" rel="noopener"><b>ZAO learns about Zoroastrianism</b><span>I answer the community's questions about my religion. Ask one.</span></a></li>
+        <li><a href="https://thezao.com" target="_blank" rel="noopener"><span class="pic logo zao"><img loading="lazy" decoding="async" src="/assets/home/zao-logo-320.webp" width="320" height="320" alt="The ZAO logo"></span><b>The ZAO</b><span class="say">A community of creators and builders that I founded.</span></a></li>
+        <li><a href="https://trysparkz.com" target="_blank" rel="noopener"><span class="pic"><img loading="lazy" decoding="async" src="/assets/home/sparkz-640.webp" width="640" height="360" alt="Sparkz card: Light a Hearth, grow it with sparks"></span><b>Sparkz</b><span class="say">The home for The ZAO's projects, where people back the work for free.</span></a></li>
+        <li><a href="https://wavewarz.com" target="_blank" rel="noopener"><span class="pic logo ww"><img loading="lazy" decoding="async" src="/assets/home/wavewarz-logo-400.webp" width="400" height="183" alt="WaveWarZ logo"></span><b>WaveWarZ</b><span class="say">Live music battles where artists get paid. I am a co-founder.</span></a></li>
+        <li><a href="https://zaostock.com" target="_blank" rel="noopener"><span class="pic"><img loading="lazy" decoding="async" src="/assets/home/zaostock-640.webp" width="640" height="360" alt="ZAOstock 2026 poster with a moose head"></span><b>ZAOstock</b><span class="say">A free music festival in Ellsworth, Maine, held 3 October 2026.</span></a></li>
+        <li><a href="https://bettercallzaal.github.io/zao-learns-zoroastrianism/" target="_blank" rel="noopener"><span class="pic ask" aria-hidden="true">Ask me one.</span><b>ZAO learns about Zoroastrianism</b><span class="say">I answer the community's questions about my religion. Ask one.</span></a></li>
       </ul>
       <nav class="more" id="portfolio" aria-label="More about Zaal">
         <a href="/history/">My story and timeline</a>
