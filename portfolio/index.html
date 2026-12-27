@@ -42,8 +42,8 @@
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     nav { position: sticky; top: 0; background: rgba(10,10,26,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); z-index: 50; }
-    nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 0.85rem; padding-bottom: 0.85rem; }
-    nav a { color: var(--text-muted); font-size: 0.9rem; }
+    nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 0.35rem; padding-bottom: 0.35rem; }
+    nav a { color: var(--text-muted); font-size: 0.9rem; display: inline-flex; align-items: center; min-height: 44px; }
     nav a:hover { color: var(--text); text-decoration: none; }
     nav .brand { font-family: 'Syne', sans-serif; font-weight: 800; color: var(--text); letter-spacing: 0.02em; }
     nav .brand .accent { color: var(--accent); }
@@ -81,7 +81,7 @@
     p.lead a { color: var(--accent); }
 
     footer { padding: 2.5rem 0 3.5rem; color: var(--text-dim); font-size: 0.85rem; text-align: center; }
-    footer a { color: var(--text-muted); margin: 0 0.6rem; }
+    footer a { color: var(--text-muted); margin: 0 0.6rem; display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; }
     footer a:hover { color: var(--text); }
     .print-link { cursor: pointer; }
     .open-to { display: inline-block; margin-top: 1.25rem; padding: 0.5rem 0.9rem; border: 1px solid var(--accent); border-radius: 6px; font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; color: var(--text); }
@@ -306,7 +306,7 @@
         <summary>
           <div class="kicker">Developer relations</div>
           <h3>ZABAL Gamez, Season 1</h3>
-          <p class="blurb">A free, three-month build event for Farcaster creators, run by The ZAO from June to August 2026: recorded workshops, an open build month, and finals decided in head-to-head battles on WaveWarZ.</p>
+          <p class="blurb">A free build event for Farcaster creators, run by The ZAO from June to early September 2026: recorded workshops, an open build month, and finals decided in head-to-head battles on WaveWarZ.</p>
         </summary>
         <div class="body">
           <!-- Note: the resume PR describes Season 1 as "workshops and pitch week" and links zabalgames.com, which now redirects. This page uses zabalgamez.com. -->
@@ -526,7 +526,7 @@
           <a href="https://zabalgamez.com" target="_blank" rel="noopener" class="portfolio-card">
             <div>
               <h3>ZABAL Gamez</h3>
-              <p>Farcaster Vibe-Coding Challenge - Season 1. June prep / July ship / August finals. Open build-a-thon onboarding builders into ZAO.</p>
+              <p>Farcaster Vibe-Coding Challenge - Season 1. Ran from June to early September 2026. Open build-a-thon onboarding builders into ZAO.</p>
             </div>
             <span class="portfolio-link">zabalgamez.com <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
           </a>

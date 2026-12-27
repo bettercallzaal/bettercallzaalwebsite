@@ -39,8 +39,8 @@
     body { background: var(--bg); color: var(--text); font-family: 'Outfit', sans-serif; font-weight: 300; line-height: 1.6; min-height: 100vh; }
     .container { max-width: 880px; margin: 0 auto; padding: 0 1.25rem; }
     nav { position: sticky; top: 0; background: rgba(10,10,26,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); z-index: 50; }
-    nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 0.85rem; padding-bottom: 0.85rem; }
-    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; }
+    nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 0.35rem; padding-bottom: 0.35rem; }
+    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; display: inline-flex; align-items: center; min-height: 44px; }
     nav a:hover { color: var(--text); }
     nav .brand { font-family: 'Syne', sans-serif; font-weight: 800; color: var(--text); letter-spacing: 0.02em; }
     nav .brand .accent { color: var(--accent); }
@@ -67,7 +67,7 @@
     .role-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 0.85rem 1.1rem; display: grid; grid-template-columns: 14px 1fr; gap: 0.85rem; align-items: start; font-size: 0.9rem; color: var(--text-muted); }
     .role-item::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin-top: 0.55rem; }
     footer { padding: 2.5rem 0; color: var(--text-dim); font-size: 0.85rem; text-align: center; }
-    footer a { color: var(--text-muted); text-decoration: none; margin: 0 0.6rem; }
+    footer a { color: var(--text-muted); text-decoration: none; margin: 0 0.6rem; display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; }
     footer a:hover { color: var(--text); }
   </style>
 </head>
@@ -142,7 +142,7 @@
         <div class="role-item"><span><strong style="color: var(--text);">ZABAL + Empire Builder</strong> - the ecosystem token launched via Clanker, wrapped as an Empire with leaderboards + boosters.</span></div>
         <div class="role-item"><span><strong style="color: var(--text);">ZOE</strong> - the agent layer. ZAO-aware AI for ops, scheduling, onboarding, on-chain queries.</span></div>
         <div class="role-item"><span><strong style="color: var(--text);">Fractal governance</strong> - peer-validated Respect-earning weekly meetings (Fractal Mondays). Governance token is earned through participation, not bought.</span></div>
-        <div class="role-item"><span><strong style="color: var(--text);">ZABAL Gamez</strong> - June prep / July submissions / August finals Farcaster vibe-coding challenge. <a style="color: var(--accent);" href="/zabalgames.html">bettercallzaal.com/zabalgames</a></span></div>
+        <div class="role-item"><span><strong style="color: var(--text);">ZABAL Gamez</strong> - Farcaster vibe-coding challenge. Season 1 ran from June to early September 2026. <a style="color: var(--accent);" href="/zabalgames.html">bettercallzaal.com/zabalgames</a></span></div>
       </div>
     </div>
   </section>
@@ -151,7 +151,7 @@
     <div class="container">
       <h2>How to plug in</h2>
       <p>If you're an artist, builder, or creator, the front door is <a style="color: var(--accent);" href="https://www.thezao.com/about" target="_blank" rel="noopener">thezao.com/about</a>. We run weekly Fractal Monday meetings - show up consistently, share what you've worked on, earn Respect, earn governance power.</p>
-      <p>If you want to build something on top of the ZAO stack (a snap, an Empire, a leaderboard, an integration), the <a style="color: var(--accent);" href="/zabalgames.html">ZABAL Gamez</a> happen June-August 2026 - prep month June, open build-a-thon July, finals August.</p>
+      <p>If you want to build something on top of the ZAO stack (a snap, an Empire, a leaderboard, an integration), the <a style="color: var(--accent);" href="/zabalgames.html">ZABAL Gamez</a> were made for that. Season 1 ran from June to early September 2026 and is closed, but you can still see how it worked.</p>
     </div>
   </section>
 

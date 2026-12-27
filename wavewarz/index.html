@@ -40,8 +40,8 @@
     body { background: var(--bg); color: var(--text); font-family: 'Outfit', sans-serif; font-weight: 300; line-height: 1.6; min-height: 100vh; }
     .container { max-width: 880px; margin: 0 auto; padding: 0 1.25rem; }
     nav { position: sticky; top: 0; background: rgba(4,8,15,0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); z-index: 50; }
-    nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 0.85rem; padding-bottom: 0.85rem; }
-    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; }
+    nav .container { display: flex; justify-content: space-between; align-items: center; padding-top: 0.35rem; padding-bottom: 0.35rem; }
+    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; display: inline-flex; align-items: center; min-height: 44px; }
     nav a:hover { color: var(--text); }
     nav .brand { font-family: 'Syne', sans-serif; font-weight: 800; color: var(--text); letter-spacing: 0.02em; }
     nav .brand .accent { background: linear-gradient(90deg, var(--accent2), var(--accent)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
@@ -65,7 +65,7 @@
     .cta-secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
     .cta-row { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.5rem; }
     footer { padding: 2.5rem 0; color: var(--text-dim); font-size: 0.85rem; text-align: center; }
-    footer a { color: var(--text-muted); text-decoration: none; margin: 0 0.6rem; }
+    footer a { color: var(--text-muted); text-decoration: none; margin: 0 0.6rem; display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; }
     footer a:hover { color: var(--text); }
     .pulse-line { height: 1px; background: linear-gradient(90deg, transparent, var(--accent), transparent); margin: 0; opacity: 0.4; }
   </style>
