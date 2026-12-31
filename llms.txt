@@ -26,7 +26,7 @@ Founder of The ZAO, co-founder of WaveWarZ, host of BCZ YapZ. Automation tech at
 - [Sparkz](https://trysparkz.com): the home for The ZAO's projects
 - [WaveWarZ](https://wavewarz.com): live music battles where artists get paid
 - [ZAOstock](https://zaostock.com): free music festival in Ellsworth, Maine, held 3 October 2026
-- [ZAO learns about Zoroastrianism](https://bettercallzaal.github.io/zao-learns-zoroastrianism/): questions and answers
+- [ZAO LearnZ Zoroastrianism](https://bettercallzaal.github.io/zao-learns-zoroastrianism/): questions and answers
 - [The ZAO newsletter](https://blog.thezao.com): built in public
 
 ## Contact
